@@ -1,0 +1,152 @@
+{
+  "portal": "remax",
+  "id_portal": "533464",
+  "url": "https://www.remax.com.ar/listings/departamento-venta-la-plata-2-dormitorios-cochera-8-533464",
+  "titulo": "DEPARTAMENTO VENTA LA PLATA 2 DORMITORIOS COCHERA",
+  "descripcion": "Calle 21 entre 59 y 60 - Departamento de 2 dormitorios, cochera y baulera en venta en La Plata.\n\nPREMIO CAPBA 2016: Edificio que recibió este reconocimiento por el Colegio de Arquitectos de la Provincia de Bs. As. Arquitectura construida, edificio multifamiliar de baja densidad.\n\nEl mismo se encuentra en el segundo piso por ascensor.\n\nCocina integrada al living comedor, 2 dormitorios, baño completo y balcón corrido (todo el ancho del living).\n\nIluminación, minimalismo, tecnología y vanguardia forman parte de este complejo de viviendas multifamiliar.\n\nPosee cochera descubierta y baulera.\n\nListo para escriturar.\n\nINCLUYE:\n - AA frio/calor INSTALADO en dormitorio principal y social. Pre instalacion en el dormitorio secundario.\n - Cortinas en todos los ambientes.\n - POSIBILIDAD DE ADQUIRIR AMUEBLADO. \n\nCaracterísticas principales\n\t•\tAscensor en el edificio.\n\t•\tClimatización por AA frío/calor.\n\t•\tCocina a gas.\n\t•\tInstalación de lavarropas en el interior.\n\t•\tAberturas de aluminio línea Módena color negro.\n\t•\tPisos de porcelanato.\n\t•\tMuebles de melamina 18 mm en cocina.\n\t•\tPlacares empotrados en los dormitorios.\n\t•\tBaño completo con bañera.\n\t•\tPortón automatizado en la entrada.\n\t•\tLlave magnética en la puerta de entrada.",
+  "tipo": "Departamento",
+  "operacion": "venta",
+  "precio": 123000.0,
+  "moneda": "USD",
+  "expensas": 110000.0,
+  "area_total": 62.44,
+  "area_cubierta": 56.94,
+  "habitaciones": 3,
+  "banos": 1,
+  "cochera": true,
+  "pileta": null,
+  "antiguedad": null,
+  "direccion": "21 E/ 59 y 60 1300",
+  "barrio": null,
+  "ciudad_norm": "La Plata",
+  "lat": -34.93325820034,
+  "lon": -57.956329460503,
+  "coord_origen": "publicada",
+  "atributos": [
+    "balcon",
+    "cochera",
+    "aire",
+    "placard",
+    "porcelanato"
+  ],
+  "reservado": null,
+  "activo": true,
+  "fecha_scraping": "2026-06-22",
+  "fecha_ultima_vista": "2026-07-22",
+  "precio_estimado": 113000.0,
+  "brecha_pct": 8.8,
+  "brecha_flag": "en",
+  "brecha_factores": [
+    {
+      "clave": "superficie_cubierta",
+      "nombre": "Superficie cubierta",
+      "detalle": "57 m²",
+      "efecto_pct": -14.3
+    },
+    {
+      "clave": "entorno",
+      "nombre": "Servicios cercanos (escuelas, comercios, transporte)",
+      "detalle": null,
+      "efecto_pct": 13.6
+    },
+    {
+      "clave": "zona",
+      "nombre": "Nivel de precios de la zona",
+      "detalle": "1.154 USD/m² alrededor",
+      "efecto_pct": -10.0
+    },
+    {
+      "clave": "aviso",
+      "nombre": "Detalles del aviso",
+      "detalle": "balcón, aire acondicionado, placards, porcelanato",
+      "efecto_pct": 8.1
+    },
+    {
+      "clave": "centro",
+      "nombre": "Distancia al centro",
+      "detalle": "1,3 km",
+      "efecto_pct": 7.6
+    },
+    {
+      "clave": "cochera",
+      "nombre": "Cochera",
+      "detalle": "sí",
+      "efecto_pct": 5.4
+    },
+    {
+      "clave": "ubicacion",
+      "nombre": "Ubicación exacta",
+      "detalle": null,
+      "efecto_pct": 4.5
+    },
+    {
+      "clave": "antiguedad",
+      "nombre": "Antigüedad",
+      "detalle": "sin dato",
+      "efecto_pct": 4.1
+    },
+    {
+      "clave": "descubierta",
+      "nombre": "Superficie sin construir (lote)",
+      "detalle": "6 m² sin construir",
+      "efecto_pct": 3.1
+    },
+    {
+      "clave": "ambientes",
+      "nombre": "Dormitorios y baños",
+      "detalle": "3 dorm. · 1 baños",
+      "efecto_pct": -1.9
+    },
+    {
+      "clave": "superficie_total",
+      "nombre": "Superficie total",
+      "detalle": "62 m²",
+      "efecto_pct": 1.7
+    },
+    {
+      "clave": "tipo",
+      "nombre": "Tipo de propiedad",
+      "detalle": "Departamento",
+      "efecto_pct": 1.5
+    },
+    {
+      "clave": "pileta",
+      "nombre": "Pileta",
+      "detalle": "no",
+      "efecto_pct": -1.1
+    },
+    {
+      "clave": "ciudad",
+      "nombre": "Ciudad",
+      "detalle": "La Plata",
+      "efecto_pct": 0.1
+    },
+    {
+      "clave": "base",
+      "nombre": "Propiedad típica del corpus",
+      "detalle": null,
+      "base_usd": 94045,
+      "efecto_pct": 0.0
+    }
+  ],
+  "geocode_metodo": "coord_publicada",
+  "geocode_confianza": "exacta",
+  "dist_centro": 1318.0,
+  "dist_escuela": 276.0,
+  "dist_supermercado": 83.5,
+  "dist_hospital": 411.5,
+  "dist_plaza": 188.5,
+  "dist_transporte": 262.0,
+  "historial": [
+    {
+      "fecha": "2026-06-22",
+      "precio": 78000.0,
+      "moneda": "USD"
+    },
+    {
+      "fecha": "2026-07-22",
+      "precio": 123000.0,
+      "moneda": "USD"
+    }
+  ]
+}

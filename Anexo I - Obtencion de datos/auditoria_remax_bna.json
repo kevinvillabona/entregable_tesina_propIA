@@ -1,0 +1,467 @@
+{
+ "remax": {
+  "avisos": 5124,
+  "campos": {
+   "precio": {
+    "coincide": 4359,
+    "distinto": 376,
+    "agregado": 10,
+    "ninguno": 80,
+    "omision": 299,
+    "exactitud_cuando_ambos_tienen_pct": 92.1,
+    "omision_pct_de_lo_publicado": 5.9
+   },
+   "moneda": {
+    "coincide": 4547,
+    "distinto": 287,
+    "omision": 290,
+    "exactitud_cuando_ambos_tienen_pct": 94.1,
+    "omision_pct_de_lo_publicado": 5.7
+   },
+   "operacion": {
+    "coincide": 4912,
+    "distinto": 3,
+    "omision": 209,
+    "exactitud_cuando_ambos_tienen_pct": 99.9,
+    "omision_pct_de_lo_publicado": 4.1
+   },
+   "tipo": {
+    "coincide": 4853,
+    "distinto": 66,
+    "omision": 205,
+    "exactitud_cuando_ambos_tienen_pct": 98.7,
+    "omision_pct_de_lo_publicado": 4.0
+   },
+   "banos": {
+    "coincide": 3607,
+    "ninguno": 1109,
+    "distinto": 112,
+    "agregado": 15,
+    "omision": 281,
+    "exactitud_cuando_ambos_tienen_pct": 97.0,
+    "omision_pct_de_lo_publicado": 7.0
+   },
+   "area_cubierta": {
+    "coincide": 3481,
+    "ninguno": 997,
+    "distinto": 239,
+    "omision": 396,
+    "agregado": 11,
+    "exactitud_cuando_ambos_tienen_pct": 93.6,
+    "omision_pct_de_lo_publicado": 9.6
+   },
+   "habitaciones": {
+    "coincide (dormitorios)": 2236,
+    "omision": 366,
+    "ninguno": 1277,
+    "coincide (ambientes)": 1127,
+    "distinto": 88,
+    "agregado": 30,
+    "exactitud_cuando_ambos_tienen_pct": 97.5,
+    "omision_pct_de_lo_publicado": 9.6
+   },
+   "area_total": {
+    "coincide": 4120,
+    "distinto": 232,
+    "omision": 770,
+    "ninguno": 2,
+    "exactitud_cuando_ambos_tienen_pct": 94.7,
+    "omision_pct_de_lo_publicado": 15.0
+   }
+  },
+  "ejemplos_distintos": {
+   "precio": [
+    {
+     "id": "579227",
+     "llm": 67000.0,
+     "fuente": 69000.0
+    },
+    {
+     "id": "578962",
+     "llm": 125000.0,
+     "fuente": 115000.0
+    },
+    {
+     "id": "578817",
+     "llm": 92500.0,
+     "fuente": 88970.0
+    },
+    {
+     "id": "578772",
+     "llm": 199000.0,
+     "fuente": 205000.0
+    },
+    {
+     "id": "579954",
+     "llm": 109000.0,
+     "fuente": 120000.0
+    }
+   ],
+   "area_cubierta": [
+    {
+     "id": "579227",
+     "llm": 199.0,
+     "fuente": 59.0
+    },
+    {
+     "id": "578962",
+     "llm": 56.0,
+     "fuente": 63.0
+    },
+    {
+     "id": "578024",
+     "llm": 25.0,
+     "fuente": 59.0
+    },
+    {
+     "id": "577794",
+     "llm": 259.0,
+     "fuente": 254.0
+    },
+    {
+     "id": "577419",
+     "llm": 64.2,
+     "fuente": 90.0
+    }
+   ],
+   "area_total": [
+    {
+     "id": "578962",
+     "llm": 86.0,
+     "fuente": [
+      80.0
+     ]
+    },
+    {
+     "id": "578024",
+     "llm": 42.0,
+     "fuente": [
+      76.0
+     ]
+    },
+    {
+     "id": "577757",
+     "llm": 145.0,
+     "fuente": [
+      150.0,
+      330.0
+     ]
+    },
+    {
+     "id": "577419",
+     "llm": 112.2,
+     "fuente": [
+      144.5,
+      100.0
+     ]
+    },
+    {
+     "id": "576514",
+     "llm": 117.8,
+     "fuente": [
+      151.51
+     ]
+    }
+   ],
+   "moneda": [
+    {
+     "id": "579565",
+     "llm": "ARS",
+     "fuente": "USD"
+    },
+    {
+     "id": "545490",
+     "llm": "ARS",
+     "fuente": "USD"
+    },
+    {
+     "id": "526732",
+     "llm": "ARS",
+     "fuente": "USD"
+    },
+    {
+     "id": "519111",
+     "llm": "ARS",
+     "fuente": "USD"
+    },
+    {
+     "id": "516078",
+     "llm": "ARS",
+     "fuente": "USD"
+    }
+   ],
+   "banos": [
+    {
+     "id": "575228",
+     "llm": 2,
+     "fuente": 1
+    },
+    {
+     "id": "565240",
+     "llm": 2,
+     "fuente": 4
+    },
+    {
+     "id": "556214",
+     "llm": 2,
+     "fuente": 3
+    },
+    {
+     "id": "554142",
+     "llm": 2,
+     "fuente": 3
+    },
+    {
+     "id": "549398",
+     "llm": 3,
+     "fuente": 1
+    }
+   ],
+   "tipo": [
+    {
+     "id": "574038",
+     "llm": "casa",
+     "fuente": "terreno"
+    },
+    {
+     "id": "565614",
+     "llm": "terreno",
+     "fuente": "campo"
+    },
+    {
+     "id": "560562",
+     "llm": "ph",
+     "fuente": "departamento"
+    },
+    {
+     "id": "559286",
+     "llm": "ph",
+     "fuente": "casa"
+    },
+    {
+     "id": "558129",
+     "llm": "terreno",
+     "fuente": "casa"
+    }
+   ],
+   "operacion": [
+    {
+     "id": "556503",
+     "llm": "alquiler",
+     "fuente": "venta"
+    },
+    {
+     "id": "491440",
+     "llm": "venta y alquiler",
+     "fuente": "venta"
+    },
+    {
+     "id": "604213",
+     "llm": "alquiler",
+     "fuente": "venta"
+    }
+   ]
+  },
+  "operacion_en_otro_formato_que_la_limpieza_normaliza": {
+   "sale": 442,
+   "Venta": 441,
+   "Venta (Sale)": 1,
+   "sell": 1,
+   "TYPE_SALE": 1
+  }
+ },
+ "bna": {
+  "avisos": 729,
+  "campos": {
+   "area_cubierta": {
+    "coincide": 706,
+    "distinto": 15,
+    "omision": 7,
+    "ninguno": 1,
+    "exactitud_cuando_ambos_tienen_pct": 97.9,
+    "omision_pct_de_lo_publicado": 1.0
+   },
+   "area_total": {
+    "coincide": 673,
+    "omision": 21,
+    "distinto": 35,
+    "exactitud_cuando_ambos_tienen_pct": 95.1,
+    "omision_pct_de_lo_publicado": 2.9
+   },
+   "antiguedad": {
+    "coincide": 683,
+    "ninguno": 32,
+    "distinto": 6,
+    "agregado": 1,
+    "omision": 7,
+    "exactitud_cuando_ambos_tienen_pct": 99.1,
+    "omision_pct_de_lo_publicado": 1.0
+   },
+   "habitaciones (dormitorios)": {
+    "ninguno": 31,
+    "agregado": 271,
+    "coincide": 316,
+    "distinto": 99,
+    "omision": 12,
+    "exactitud_cuando_ambos_tienen_pct": 76.1,
+    "omision_pct_de_lo_publicado": 2.8
+   },
+   "banos": {
+    "ninguno": 87,
+    "agregado": 223,
+    "coincide": 402,
+    "distinto": 12,
+    "omision": 5,
+    "exactitud_cuando_ambos_tienen_pct": 97.1,
+    "omision_pct_de_lo_publicado": 1.2
+   },
+   "precio": {
+    "coincide": 722,
+    "omision": 7,
+    "exactitud_cuando_ambos_tienen_pct": 100.0,
+    "omision_pct_de_lo_publicado": 1.0
+   }
+  },
+  "ejemplos_distintos": {
+   "habitaciones (dormitorios)": [
+    {
+     "id": "28071",
+     "llm": 3,
+     "fuente": 2.0
+    },
+    {
+     "id": "46212",
+     "llm": 6,
+     "fuente": 2.0
+    },
+    {
+     "id": "55886",
+     "llm": 5,
+     "fuente": 3.0
+    },
+    {
+     "id": "16549",
+     "llm": 5,
+     "fuente": 2.0
+    },
+    {
+     "id": "17023",
+     "llm": 5,
+     "fuente": 3.0
+    }
+   ],
+   "area_total": [
+    {
+     "id": "43622",
+     "llm": 240.0,
+     "fuente": 152.0
+    },
+    {
+     "id": "60986",
+     "llm": 252.0,
+     "fuente": 140.0
+    },
+    {
+     "id": "6100",
+     "llm": 288.0,
+     "fuente": 210.0
+    },
+    {
+     "id": "16314",
+     "llm": 300.0,
+     "fuente": 135.0
+    },
+    {
+     "id": "16420",
+     "llm": 272.79,
+     "fuente": 270.0
+    }
+   ],
+   "area_cubierta": [
+    {
+     "id": "47497",
+     "llm": 113.0,
+     "fuente": 110.0
+    },
+    {
+     "id": "6100",
+     "llm": 210.0,
+     "fuente": 200.0
+    },
+    {
+     "id": "16439",
+     "llm": 146.0,
+     "fuente": 98.0
+    },
+    {
+     "id": "22610",
+     "llm": 97.0,
+     "fuente": 269.0
+    },
+    {
+     "id": "28157",
+     "llm": 126.0,
+     "fuente": 96.0
+    }
+   ],
+   "banos": [
+    {
+     "id": "50153",
+     "llm": 2,
+     "fuente": 1.0
+    },
+    {
+     "id": "55886",
+     "llm": 3,
+     "fuente": 2.0
+    },
+    {
+     "id": "56060",
+     "llm": 3,
+     "fuente": 1.0
+    },
+    {
+     "id": "24518",
+     "llm": 3,
+     "fuente": 1.0
+    },
+    {
+     "id": "24871",
+     "llm": 2,
+     "fuente": 1.0
+    }
+   ],
+   "antiguedad": [
+    {
+     "id": "25813",
+     "llm": 72,
+     "fuente": 1950.0
+    },
+    {
+     "id": "30205",
+     "llm": 34,
+     "fuente": 1988.0
+    },
+    {
+     "id": "40233",
+     "llm": 30,
+     "fuente": 50.0
+    },
+    {
+     "id": "40982",
+     "llm": 30,
+     "fuente": 47.0
+    },
+    {
+     "id": "45904",
+     "llm": 43,
+     "fuente": 45.0
+    }
+   ]
+  }
+ },
+ "planilla_manual": {
+  "archivo": "data\\processed\\auditoria_extraccion_planilla.csv",
+  "avisos": 96
+ }
+}

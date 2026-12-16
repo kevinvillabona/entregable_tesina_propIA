@@ -1,0 +1,10 @@
+Sos un extractor de datos inmobiliarios. A continuación hay {n} avisos de propiedades argentinas. Para cada uno, completá el modelo estructurado.
+Reglas:
+- Devolvé un JSON con clave 'propiedades': array de exactamente {n} objetos, en el mismo orden.
+- Usá null cuando un dato no aparezca; no inventes.
+- precio: solo el número, sin símbolos ni separadores de miles.
+- moneda: 'USD' o 'ARS'.
+- cochera, pileta y apto_banco: inferilos del texto libre.
+- fotos_urls: solo URLs completas (http/https) de fotografías del inmueble; excluir logos, íconos, banderas y cualquier imagen de navegación o branding del sitio.
+
+{avisos}

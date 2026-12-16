@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-10-28",
+ "banda_neutra": 13.2,
+ "n_reservados_activos": 171,
+ "reservados": {
+  "n": 171,
+  "mediana": -1.5,
+  "media": -0.7,
+  "p25": -16.9,
+  "p75": 10.1,
+  "reparto": {
+   "sobre": 19,
+   "en": 51,
+   "bajo": 30
+  }
+ },
+ "en_venta": {
+  "n": 648,
+  "mediana": 2.4,
+  "media": 5.2,
+  "p25": -8.4,
+  "p75": 15.2,
+  "reparto": {
+   "sobre": 28,
+   "en": 55,
+   "bajo": 17
+  }
+ },
+ "mannwhitney_p": 0.0012,
+ "mannwhitney_p_una_cola": 0.0006,
+ "diferencia_mediana_pp": -3.9
+}

@@ -1,0 +1,152 @@
+{
+  "portal": "remax",
+  "id_portal": "457645",
+  "url": "https://www.remax.com.ar/listings/casa-en-venta-la-plata-27-457645",
+  "titulo": "CASA EN VENTA LA PLATA",
+  "descripcion": "\nCasa ubicada en Barrio Norte en calle 6 entre 33 y 34  desarrollada sobre un lote de 376m2.\n\nEl frente de la propiedad cuenta con perímetro cerrado, portón vehicular automatizado y acceso peatonal con puerta de seguridad. La cochera cubierta, con techo vidriado, aporta iluminación natural a los interiores y permite el guardado de dos vehículos. Se complementa con un jardín frontal interno.\n\nEn planta baja se desarrolla el sector social, compuesto por living comedor en doble altura, con balcón interior, frente vidriado y cielorrasos con iluminación cenital. Dispone de un escritorio o dormitorio, toilette, y cocina con comedor diario integrada mediante barra e isla, equipada con muebles Johnson con sistema soft-close, horno empotrado, anafe con campana y espacios de guardado. El lavadero se encuentra integrado lateralmente, con segunda bacha y cubierta vidriada.\n\nEn planta alta se ubica el sector privado, conformado por una suite principal con balcón, vestidor independiente y baño tripartimentado, además de dos dormitorios adicionales, uno de ellos con posibilidad de división, ambos con baños completos. Un tercer nivel alberga la sala de máquinas y servicios, con caldera y calefón Rinnai digital de alta capacidad.\n\nEl exterior presenta un jardín intermedio parquizado, galería cubierta y piscina de 3 x 6 m con climatización, filtro automático y cascada.\n\nLa propiedad dispone de un quincho independiente de dos plantas, con instalaciones propias. En planta baja se desarrolla un espacio social con parrilla, horno pizzero, isla y mobiliario, además de toilette y lavadero. La planta alta está destinada a sector spa, con hidromasaje empotrado, sauna, ducha escocesa y área de estar, con visuales al jardín posterior.\n\nLa vivienda cuenta con aberturas de PVC con DVH, climatización por radiadores y aires acondicionados, y sistema hidráulico redundante compuesto por cisterna, bombas presurizadoras y tanques elevados. En materia de seguridad, dispone de alarma instalada y cámaras distribuidas en sistemas independientes, con preparación para monitoreo centralizado.",
+  "tipo": "Casa",
+  "operacion": "venta",
+  "precio": 600000.0,
+  "moneda": "USD",
+  "expensas": null,
+  "area_total": 400.0,
+  "area_cubierta": 400.0,
+  "habitaciones": 4,
+  "banos": 3,
+  "cochera": true,
+  "pileta": true,
+  "antiguedad": 14,
+  "direccion": "6 Entre 33 y 34",
+  "barrio": "Barrio Norte",
+  "ciudad_norm": "La Plata",
+  "lat": -34.900621289274,
+  "lon": -57.966472908881,
+  "coord_origen": "publicada",
+  "atributos": [
+    "parrilla",
+    "quincho",
+    "lavadero",
+    "jardin",
+    "balcon",
+    "pileta",
+    "cochera",
+    "vestidor",
+    "suite",
+    "toilette"
+  ],
+  "reservado": null,
+  "activo": true,
+  "fecha_scraping": "2026-06-24",
+  "fecha_ultima_vista": "2026-09-02",
+  "precio_estimado": 386000.0,
+  "brecha_pct": 55.4,
+  "brecha_flag": "sobre",
+  "brecha_factores": [
+    {
+      "clave": "superficie_cubierta",
+      "nombre": "Superficie cubierta",
+      "detalle": "400 m²",
+      "efecto_pct": 79.7
+    },
+    {
+      "clave": "zona",
+      "nombre": "Nivel de precios de la zona",
+      "detalle": "764 USD/m² alrededor",
+      "efecto_pct": 57.7
+    },
+    {
+      "clave": "ambientes",
+      "nombre": "Dormitorios y baños",
+      "detalle": "4 dorm. · 3 baños",
+      "efecto_pct": 7.9
+    },
+    {
+      "clave": "aviso",
+      "nombre": "Detalles del aviso",
+      "detalle": "parrilla, quincho, lavadero, jardín…",
+      "efecto_pct": 7.4
+    },
+    {
+      "clave": "pileta",
+      "nombre": "Pileta",
+      "detalle": "sí",
+      "efecto_pct": 5.0
+    },
+    {
+      "clave": "descubierta",
+      "nombre": "Superficie sin construir (lote)",
+      "detalle": "0 m² sin construir",
+      "efecto_pct": 3.5
+    },
+    {
+      "clave": "antiguedad",
+      "nombre": "Antigüedad",
+      "detalle": "14 años",
+      "efecto_pct": 3.3
+    },
+    {
+      "clave": "ubicacion",
+      "nombre": "Ubicación exacta",
+      "detalle": null,
+      "efecto_pct": 3.1
+    },
+    {
+      "clave": "entorno",
+      "nombre": "Servicios cercanos (escuelas, comercios, transporte)",
+      "detalle": null,
+      "efecto_pct": 3.1
+    },
+    {
+      "clave": "cochera",
+      "nombre": "Cochera",
+      "detalle": "sí",
+      "efecto_pct": 2.5
+    },
+    {
+      "clave": "tipo",
+      "nombre": "Tipo de propiedad",
+      "detalle": "Casa",
+      "efecto_pct": 1.8
+    },
+    {
+      "clave": "centro",
+      "nombre": "Distancia al centro",
+      "detalle": "2,6 km",
+      "efecto_pct": 1.3
+    },
+    {
+      "clave": "ciudad",
+      "nombre": "Ciudad",
+      "detalle": "La Plata",
+      "efecto_pct": 0.3
+    },
+    {
+      "clave": "superficie_total",
+      "nombre": "Superficie total",
+      "detalle": "400 m²",
+      "efecto_pct": 0.1
+    },
+    {
+      "clave": "base",
+      "nombre": "Propiedad típica del corpus",
+      "detalle": null,
+      "base_usd": 92953,
+      "efecto_pct": 0.0
+    }
+  ],
+  "geocode_metodo": "coord_publicada",
+  "geocode_confianza": "exacta",
+  "dist_centro": 2565.5,
+  "dist_escuela": 151.3,
+  "dist_supermercado": 235.6,
+  "dist_hospital": 31.4,
+  "dist_plaza": 660.6,
+  "dist_transporte": 161.2,
+  "historial": [
+    {
+      "fecha": "2026-06-24",
+      "precio": 600000.0,
+      "moneda": "USD"
+    }
+  ]
+}

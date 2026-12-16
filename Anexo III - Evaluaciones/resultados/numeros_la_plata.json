@@ -1,0 +1,369 @@
+{
+ "fecha": "2026-10-28",
+ "alcance": "la_plata",
+ "embudo": 8157,
+ "n_test": 1633,
+ "campeon": 12.99,
+ "servible": {
+  "sin_fusion": 12.99,
+  "con_fusion": 11.67
+ },
+ "rango": {
+  "ensanche_log10": 0.02494,
+  "cobertura_objetivo": 60.0,
+  "cobertura": 61.7,
+  "ancho_mediano_pct": 35.3,
+  "n_calibracion": 980
+ },
+ "escalera": {
+  "mercado": {
+   "media": 24.76,
+   "desvio": 0.61,
+   "min": 24.08,
+   "max": 25.56
+  },
+  "lineal": {
+   "media": 21.21,
+   "desvio": 0.1,
+   "min": 21.11,
+   "max": 21.34
+  },
+  "tabular": {
+   "media": 17.29,
+   "desvio": 0.21,
+   "min": 17.07,
+   "max": 17.56
+  },
+  "full": {
+   "media": 13.38,
+   "desvio": 0.33,
+   "min": 13.1,
+   "max": 13.8
+  },
+  "full+zonal": {
+   "media": 13.24,
+   "desvio": 0.5,
+   "min": 12.57,
+   "max": 13.75
+  },
+  "full+zonal+visual": {
+   "media": 11.93,
+   "desvio": 0.17,
+   "min": 11.68,
+   "max": 12.03
+  }
+ },
+ "aporte_visual": [
+  0.8900000000000006,
+  1.7300000000000004,
+  1.1899999999999995,
+  1.4100000000000001
+ ],
+ "aporte_zonal": [
+  0.5299999999999994,
+  0.05000000000000071,
+  0.2900000000000009,
+  -0.29999999999999893
+ ],
+ "segmentos": {
+  "Casa": 15.5,
+  "Departamento": 9.56,
+  "PH": 12.81,
+  ">120 m2": 15.02,
+  "quintil caro": 14.74,
+  "La Plata": 11.93
+ },
+ "hipotesis": {
+  "geografia": {
+   "wilcoxon_p_por_semilla": [
+    3.5829729277025784e-36,
+    6.513110945566262e-28,
+    1.026167383449437e-33,
+    7.358514043451014e-36
+   ],
+   "wilcoxon_p_max": 6.513110945566262e-28,
+   "delta_pp_por_semilla": [
+    -4.46,
+    -3.55,
+    -3.59,
+    -4.06
+   ],
+   "ic95_por_semilla": [
+    [
+     -5.33,
+     -3.24
+    ],
+    [
+     -4.85,
+     -2.55
+    ],
+    [
+     -4.59,
+     -2.62
+    ],
+    [
+     -5.27,
+     -2.86
+    ]
+   ],
+   "significativa_en_todas": true
+  },
+  "nivel zonal": {
+   "wilcoxon_p_por_semilla": [
+    0.3024370945049607,
+    0.8629663981468148,
+    0.7142045752374327,
+    0.7635091734434519
+   ],
+   "wilcoxon_p_max": 0.8629663981468148,
+   "delta_pp_por_semilla": [
+    -0.53,
+    -0.05,
+    -0.29,
+    0.3
+   ],
+   "ic95_por_semilla": [
+    [
+     -1.18,
+     0.44
+    ],
+    [
+     -0.8,
+     0.79
+    ],
+    [
+     -0.96,
+     0.56
+    ],
+    [
+     -0.31,
+     0.85
+    ]
+   ],
+   "significativa_en_todas": false
+  },
+  "fotos": {
+   "wilcoxon_p_por_semilla": [
+    6.5523455922829416e-09,
+    1.4880734478597663e-13,
+    6.470265948864442e-11,
+    9.94773846300635e-06
+   ],
+   "wilcoxon_p_max": 9.94773846300635e-06,
+   "delta_pp_por_semilla": [
+    -0.89,
+    -1.73,
+    -1.19,
+    -1.41
+   ],
+   "ic95_por_semilla": [
+    [
+     -2.39,
+     -0.09
+    ],
+    [
+     -2.82,
+     -0.88
+    ],
+    [
+     -2.09,
+     -0.24
+    ],
+    [
+     -2.26,
+     -0.55
+    ]
+   ],
+   "significativa_en_todas": true
+  }
+ },
+ "fotos_split_oficial": {
+  "avisos_que_mejoran": 897,
+  "avisos_que_empeoran": 736
+ },
+ "residuos": {
+  "mae_usd": 20293,
+  "medae_usd": 10248,
+  "r2_log10": 0.863,
+  "r2_usd": 0.771,
+  "error_con_signo_mediano_pct": -0.78,
+  "pct_subestima": 52.1,
+  "por_quintil_de_precio": {
+   "q1 más baratas": {
+    "n": 327,
+    "precio_mediano": 47900,
+    "error_con_signo_mediano_pct": 12.4,
+    "medape": 13.36,
+    "pct_subestima": 19.6
+   },
+   "q2": {
+    "n": 334,
+    "precio_mediano": 65000,
+    "error_con_signo_mediano_pct": 0.42,
+    "medape": 8.96,
+    "pct_subestima": 49.4
+   },
+   "q3": {
+    "n": 331,
+    "precio_mediano": 88000,
+    "error_con_signo_mediano_pct": -0.85,
+    "medape": 10.03,
+    "pct_subestima": 52.9
+   },
+   "q4": {
+    "n": 314,
+    "precio_mediano": 125000,
+    "error_con_signo_mediano_pct": -6.49,
+    "medape": 11.77,
+    "pct_subestima": 67.2
+   },
+   "q5 más caras": {
+    "n": 327,
+    "precio_mediano": 222000,
+    "error_con_signo_mediano_pct": -11.03,
+    "medape": 14.95,
+    "pct_subestima": 71.9
+   }
+  },
+  "por_tipo": {
+   "Departamento": {
+    "n": 804,
+    "error_con_signo_mediano_pct": -0.11,
+    "medape": 9.55
+   },
+   "Casa": {
+    "n": 642,
+    "error_con_signo_mediano_pct": -2.65,
+    "medape": 16.0
+   },
+   "PH": {
+    "n": 175,
+    "error_con_signo_mediano_pct": 1.82,
+    "medape": 12.27
+   }
+  },
+  "por_ciudad": {
+   "La Plata": {
+    "n": 1633,
+    "error_con_signo_mediano_pct": -0.78,
+    "medape": 11.68
+   }
+  }
+ },
+ "residuos_lineal": {
+  "mae_usd": 417890,
+  "medae_usd": 17842,
+  "r2_log10": 0.57,
+  "r2_usd": -28538.528,
+  "error_con_signo_mediano_pct": 1.26,
+  "pct_subestima": 48.5,
+  "por_quintil_de_precio": {
+   "q1 más baratas": {
+    "n": 327,
+    "precio_mediano": 47900,
+    "error_con_signo_mediano_pct": 39.7,
+    "medape": 39.7,
+    "pct_subestima": 4.0
+   },
+   "q2": {
+    "n": 334,
+    "precio_mediano": 65000,
+    "error_con_signo_mediano_pct": 5.37,
+    "medape": 11.63,
+    "pct_subestima": 34.1
+   },
+   "q3": {
+    "n": 331,
+    "precio_mediano": 88000,
+    "error_con_signo_mediano_pct": -2.54,
+    "medape": 13.03,
+    "pct_subestima": 54.4
+   },
+   "q4": {
+    "n": 314,
+    "precio_mediano": 125000,
+    "error_con_signo_mediano_pct": -17.9,
+    "medape": 22.36,
+    "pct_subestima": 76.1
+   },
+   "q5 más caras": {
+    "n": 327,
+    "precio_mediano": 222000,
+    "error_con_signo_mediano_pct": -24.97,
+    "medape": 29.91,
+    "pct_subestima": 75.2
+   }
+  },
+  "por_tipo": {
+   "Departamento": {
+    "n": 804,
+    "error_con_signo_mediano_pct": 3.2,
+    "medape": 20.15
+   },
+   "Casa": {
+    "n": 642,
+    "error_con_signo_mediano_pct": -2.13,
+    "medape": 24.16
+   },
+   "PH": {
+    "n": 175,
+    "error_con_signo_mediano_pct": -1.22,
+    "medape": 16.39
+   }
+  },
+  "por_ciudad": {
+   "La Plata": {
+    "n": 1633,
+    "error_con_signo_mediano_pct": 1.26,
+    "medape": 21.11
+   }
+  }
+ },
+ "brecha": {
+  "medape_oof": 13.24,
+  "banda": 13.2,
+  "n": 8157,
+  "conteo": {
+   "en": 4059,
+   "bajo": 1957,
+   "sobre": 2141
+  },
+  "reparto": {
+   "sobre": 26,
+   "en": 50,
+   "bajo": 24
+  }
+ },
+ "reservados": {
+  "fecha": "2026-10-28",
+  "banda_neutra": 13.2,
+  "n_reservados_activos": 171,
+  "reservados": {
+   "n": 171,
+   "mediana": -1.5,
+   "media": -0.7,
+   "p25": -16.9,
+   "p75": 10.1,
+   "reparto": {
+    "sobre": 19,
+    "en": 51,
+    "bajo": 30
+   }
+  },
+  "en_venta": {
+   "n": 648,
+   "mediana": 2.4,
+   "media": 5.2,
+   "p25": -8.4,
+   "p75": 15.2,
+   "reparto": {
+    "sobre": 28,
+    "en": 55,
+    "bajo": 17
+   }
+  },
+  "mannwhitney_p": 0.0012,
+  "mannwhitney_p_una_cola": 0.0006,
+  "diferencia_mediana_pp": -3.9
+ }
+}

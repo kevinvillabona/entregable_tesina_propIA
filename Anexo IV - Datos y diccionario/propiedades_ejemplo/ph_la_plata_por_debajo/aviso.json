@@ -1,0 +1,146 @@
+{
+  "portal": "remax",
+  "id_portal": "559469",
+  "url": "https://www.remax.com.ar/listings/casa-en-ph-en-venta-3-domritorios-al-frente-559469",
+  "titulo": "CASA EN PH EN VENTA 3 DOMRITORIOS AL FRENTE",
+  "descripcion": "Calle 527 e/ 120 y 121 - Tolosa - La Plata\n\nCASA EN PH DE 3 DORMITORIOS EN VENTA - TOLOSA - LA PLATA - 145 M²\n\nPropiedad ubicada estratégicamente en Tolosa, La Plata, con una superficie total de 145 m² distribuidos en dos plantas. Construcción sólida del año 1985, en buen estado general.\n\nDistribución funcional con amplios espacios integrados. Planta baja compuesta por living - comedor con diseño abierto, cocina - comedor completamente equipada, baño completo, patio con parrilla y sector de lavadero. La planta alta desarrolla tres dormitorios y un segundo baño completo.\n\nServicios completos que incluyen electricidad, agua, gas natural, internet, telefonía, desagüe cloacal y televisión por cable y satelital. Cuenta con calefacción, optimizando el confort durante todo el año.\n\nCaracterísticas destacadas: disposición al frente, excelente iluminación natural, distribución racional de espacios y potencial de adaptación para uso residencial o profesional.\n\nOportunidad de inversión para quienes buscan una propiedad versátil en una zona consolidada de Tolosa. Contacte para coordinar visita y conocer en detalle esta propiedad.",
+  "tipo": "PH",
+  "operacion": "venta",
+  "precio": 59750.0,
+  "moneda": "USD",
+  "expensas": 0.0,
+  "area_total": 144.86,
+  "area_cubierta": 122.5,
+  "habitaciones": 4,
+  "banos": 2,
+  "cochera": false,
+  "pileta": null,
+  "antiguedad": 41,
+  "direccion": "Calle 527 E/ 120 y 121 0",
+  "barrio": "Tolosa",
+  "ciudad_norm": "La Plata",
+  "lat": -34.8851425,
+  "lon": -57.961589,
+  "coord_origen": "publicada",
+  "atributos": [
+    "parrilla",
+    "lavadero",
+    "patio",
+    "calefaccion"
+  ],
+  "reservado": null,
+  "activo": true,
+  "fecha_scraping": "2026-06-17",
+  "fecha_ultima_vista": "2026-06-30",
+  "precio_estimado": 84000.0,
+  "brecha_pct": -28.9,
+  "brecha_flag": "bajo",
+  "brecha_factores": [
+    {
+      "clave": "superficie_cubierta",
+      "nombre": "Superficie cubierta",
+      "detalle": "122 m²",
+      "efecto_pct": 21.5
+    },
+    {
+      "clave": "tipo",
+      "nombre": "Tipo de propiedad",
+      "detalle": "PH",
+      "efecto_pct": -11.7
+    },
+    {
+      "clave": "centro",
+      "nombre": "Distancia al centro",
+      "detalle": "4,1 km",
+      "efecto_pct": -8.7
+    },
+    {
+      "clave": "antiguedad",
+      "nombre": "Antigüedad",
+      "detalle": "41 años",
+      "efecto_pct": -8.4
+    },
+    {
+      "clave": "ambientes",
+      "nombre": "Dormitorios y baños",
+      "detalle": "4 dorm. · 2 baños",
+      "efecto_pct": 4.6
+    },
+    {
+      "clave": "pileta",
+      "nombre": "Pileta",
+      "detalle": "no",
+      "efecto_pct": -3.6
+    },
+    {
+      "clave": "entorno",
+      "nombre": "Servicios cercanos (escuelas, comercios, transporte)",
+      "detalle": null,
+      "efecto_pct": -3.1
+    },
+    {
+      "clave": "descubierta",
+      "nombre": "Superficie sin construir (lote)",
+      "detalle": "22 m² sin construir",
+      "efecto_pct": 2.0
+    },
+    {
+      "clave": "cochera",
+      "nombre": "Cochera",
+      "detalle": "no",
+      "efecto_pct": -1.2
+    },
+    {
+      "clave": "aviso",
+      "nombre": "Detalles del aviso",
+      "detalle": "parrilla, lavadero, patio, calefacción",
+      "efecto_pct": 1.1
+    },
+    {
+      "clave": "superficie_total",
+      "nombre": "Superficie total",
+      "detalle": "145 m²",
+      "efecto_pct": 0.9
+    },
+    {
+      "clave": "ubicacion",
+      "nombre": "Ubicación exacta",
+      "detalle": null,
+      "efecto_pct": 0.7
+    },
+    {
+      "clave": "zona",
+      "nombre": "Nivel de precios de la zona",
+      "detalle": "654 USD/m² alrededor",
+      "efecto_pct": -0.2
+    },
+    {
+      "clave": "ciudad",
+      "nombre": "Ciudad",
+      "detalle": "La Plata",
+      "efecto_pct": 0.1
+    },
+    {
+      "clave": "base",
+      "nombre": "Propiedad típica del corpus",
+      "detalle": null,
+      "base_usd": 93263,
+      "efecto_pct": 0.0
+    }
+  ],
+  "geocode_metodo": "coord_publicada",
+  "geocode_confianza": "exacta",
+  "dist_centro": 4094.1,
+  "dist_escuela": 821.0,
+  "dist_supermercado": 517.7,
+  "dist_hospital": 912.7,
+  "dist_plaza": 767.1,
+  "dist_transporte": 601.1,
+  "historial": [
+    {
+      "fecha": "2026-06-17",
+      "precio": 59750.0,
+      "moneda": "USD"
+    }
+  ]
+}

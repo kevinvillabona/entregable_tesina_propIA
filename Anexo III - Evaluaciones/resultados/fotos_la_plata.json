@@ -1,0 +1,917 @@
+{
+ "fecha": "2026-10-28",
+ "alcance": "la_plata",
+ "n": 8157,
+ "k_pca": 16,
+ "semillas": [
+  42,
+  43,
+  44,
+  45
+ ],
+ "resumen": {
+  "sin_fotos": {
+   "medape_media": 13.29,
+   "medape_por_semilla": [
+    13.08,
+    13.64,
+    13.22,
+    13.22
+   ]
+  },
+  "resnet50_12": {
+   "medape_media": 13.41,
+   "medape_por_semilla": [
+    12.99,
+    13.42,
+    13.77,
+    13.46
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -0.1,
+    -0.22,
+    0.55,
+    0.24
+   ],
+   "aporte_demostrado": false
+  },
+  "clip_12": {
+   "medape_media": 12.41,
+   "medape_por_semilla": [
+    11.94,
+    12.5,
+    12.73,
+    12.46
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -1.14,
+    -1.14,
+    -0.49,
+    -0.76
+   ],
+   "aporte_demostrado": false
+  },
+  "dinov2_12": {
+   "medape_media": 13.18,
+   "medape_por_semilla": [
+    12.97,
+    13.49,
+    13.36,
+    12.9
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -0.11,
+    -0.16,
+    0.14,
+    -0.33
+   ],
+   "aporte_demostrado": false
+  },
+  "clip_completo": {
+   "medape_media": 11.84,
+   "medape_por_semilla": [
+    11.5,
+    11.85,
+    11.94,
+    12.08
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -1.58,
+    -1.79,
+    -1.29,
+    -1.15
+   ],
+   "aporte_demostrado": true
+  },
+  "dinov2_completo": {
+   "medape_media": 12.48,
+   "medape_por_semilla": [
+    12.43,
+    12.7,
+    12.49,
+    12.32
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -0.65,
+    -0.94,
+    -0.73,
+    -0.9
+   ],
+   "aporte_demostrado": false
+  },
+  "clip_y_dinov2_completo": {
+   "medape_media": 12.2,
+   "medape_por_semilla": [
+    12.05,
+    12.23,
+    12.06,
+    12.46
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -1.03,
+    -1.42,
+    -1.16,
+    -0.76
+   ],
+   "aporte_demostrado": false
+  },
+  "fusion_tardia_clip": {
+   "medape_media": 12.87,
+   "medape_por_semilla": [
+    12.56,
+    13.43,
+    12.8,
+    12.67
+   ],
+   "aporte_sobre_sin_fotos_pp": [
+    -0.52,
+    -0.22,
+    -0.42,
+    -0.55
+   ],
+   "aporte_demostrado": false
+  },
+  "resnet_contra_clip_mismas_fotos": {
+   "delta_pp_por_semilla": [
+    1.05,
+    0.92,
+    1.04,
+    1.0
+   ],
+   "ic95_por_semilla": [
+    [
+     0.44,
+     1.78
+    ],
+    [
+     -0.03,
+     1.52
+    ],
+    [
+     0.11,
+     1.85
+    ],
+    [
+     0.2,
+     1.82
+    ]
+   ],
+   "wilcoxon_p_por_semilla": [
+    1.0321238199910766e-06,
+    4.939275166281794e-05,
+    6.45095787337434e-05,
+    0.00015708231729914606
+   ]
+  },
+  "dinov2_contra_clip_mismas_fotos": {
+   "delta_pp_por_semilla": [
+    1.03,
+    0.99,
+    0.63,
+    0.43
+   ],
+   "ic95_por_semilla": [
+    [
+     0.42,
+     1.7
+    ],
+    [
+     0.1,
+     1.58
+    ],
+    [
+     -0.29,
+     1.38
+    ],
+    [
+     -0.35,
+     1.3
+    ]
+   ],
+   "wilcoxon_p_por_semilla": [
+    0.0004747012467961714,
+    0.01995492690533006,
+    0.01837986328236626,
+    0.16508841588454204
+   ]
+  }
+ },
+ "filas": [
+  {
+   "semilla": 42,
+   "n_test": 1633,
+   "alfa_fusion_tardia": 1.4,
+   "medape": {
+    "sin_fotos": 13.08,
+    "resnet50_12": 12.99,
+    "clip_12": 11.94,
+    "dinov2_12": 12.97,
+    "clip_completo": 11.5,
+    "dinov2_completo": 12.43,
+    "clip_y_dinov2_completo": 12.05,
+    "fusion_tardia_clip": 12.56
+   },
+   "contra_sin_fotos": {
+    "resnet50_12": {
+     "delta_pp": -0.1,
+     "ic95": [
+      -0.9,
+      0.92
+     ],
+     "wilcoxon_p": 0.03296873884666823,
+     "avisos_donde_el_otro_acierta_mejor": 851,
+     "avisos_donde_el_campeon_acierta_mejor": 782
+    },
+    "clip_12": {
+     "delta_pp": -1.14,
+     "ic95": [
+      -2.07,
+      -0.02
+     ],
+     "wilcoxon_p": 2.4667169441210737e-08,
+     "avisos_donde_el_otro_acierta_mejor": 902,
+     "avisos_donde_el_campeon_acierta_mejor": 731
+    },
+    "dinov2_12": {
+     "delta_pp": -0.11,
+     "ic95": [
+      -0.98,
+      1.04
+     ],
+     "wilcoxon_p": 0.0003293765385813866,
+     "avisos_donde_el_otro_acierta_mejor": 857,
+     "avisos_donde_el_campeon_acierta_mejor": 776
+    },
+    "clip_completo": {
+     "delta_pp": -1.58,
+     "ic95": [
+      -2.47,
+      -0.35
+     ],
+     "wilcoxon_p": 5.994375650658088e-09,
+     "avisos_donde_el_otro_acierta_mejor": 893,
+     "avisos_donde_el_campeon_acierta_mejor": 740
+    },
+    "dinov2_completo": {
+     "delta_pp": -0.65,
+     "ic95": [
+      -1.61,
+      0.5
+     ],
+     "wilcoxon_p": 2.5076475775900304e-05,
+     "avisos_donde_el_otro_acierta_mejor": 891,
+     "avisos_donde_el_campeon_acierta_mejor": 742
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": -1.03,
+     "ic95": [
+      -1.92,
+      0.18
+     ],
+     "wilcoxon_p": 4.685015104636676e-07,
+     "avisos_donde_el_otro_acierta_mejor": 885,
+     "avisos_donde_el_campeon_acierta_mejor": 748
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": -0.52,
+     "ic95": [
+      -0.73,
+      0.08
+     ],
+     "wilcoxon_p": 6.473442166980732e-24,
+     "avisos_donde_el_otro_acierta_mejor": 993,
+     "avisos_donde_el_campeon_acierta_mejor": 621
+    }
+   },
+   "contra_clip_completo": {
+    "sin_fotos": {
+     "delta_pp": 1.58,
+     "ic95": [
+      0.31,
+      2.4
+     ],
+     "wilcoxon_p": 5.994375650658088e-09,
+     "avisos_donde_el_otro_acierta_mejor": 740,
+     "avisos_donde_el_campeon_acierta_mejor": 893
+    },
+    "resnet50_12": {
+     "delta_pp": 1.48,
+     "ic95": [
+      0.73,
+      2.13
+     ],
+     "wilcoxon_p": 5.908525457711425e-07,
+     "avisos_donde_el_otro_acierta_mejor": 730,
+     "avisos_donde_el_campeon_acierta_mejor": 903
+    },
+    "clip_12": {
+     "delta_pp": 0.43,
+     "ic95": [
+      -0.15,
+      0.92
+     ],
+     "wilcoxon_p": 0.16865854156158055,
+     "avisos_donde_el_otro_acierta_mejor": 792,
+     "avisos_donde_el_campeon_acierta_mejor": 841
+    },
+    "dinov2_12": {
+     "delta_pp": 1.47,
+     "ic95": [
+      0.74,
+      2.03
+     ],
+     "wilcoxon_p": 0.00023240389202771887,
+     "avisos_donde_el_otro_acierta_mejor": 768,
+     "avisos_donde_el_campeon_acierta_mejor": 865
+    },
+    "dinov2_completo": {
+     "delta_pp": 0.93,
+     "ic95": [
+      0.22,
+      1.45
+     ],
+     "wilcoxon_p": 0.0006579121543353919,
+     "avisos_donde_el_otro_acierta_mejor": 753,
+     "avisos_donde_el_campeon_acierta_mejor": 880
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": 0.55,
+     "ic95": [
+      0.08,
+      0.95
+     ],
+     "wilcoxon_p": 0.08077076149999039,
+     "avisos_donde_el_otro_acierta_mejor": 785,
+     "avisos_donde_el_campeon_acierta_mejor": 848
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": 1.06,
+     "ic95": [
+      0.22,
+      1.98
+     ],
+     "wilcoxon_p": 1.8386197579424256e-06,
+     "avisos_donde_el_otro_acierta_mejor": 749,
+     "avisos_donde_el_campeon_acierta_mejor": 884
+    }
+   },
+   "resnet_contra_clip_mismas_fotos": {
+    "delta_pp": 1.05,
+    "ic95": [
+     0.44,
+     1.78
+    ],
+    "wilcoxon_p": 1.0321238199910766e-06,
+    "avisos_donde_el_otro_acierta_mejor": 729,
+    "avisos_donde_el_campeon_acierta_mejor": 904
+   },
+   "dinov2_contra_clip_mismas_fotos": {
+    "delta_pp": 1.03,
+    "ic95": [
+     0.42,
+     1.7
+    ],
+    "wilcoxon_p": 0.0004747012467961714,
+    "avisos_donde_el_otro_acierta_mejor": 769,
+    "avisos_donde_el_campeon_acierta_mejor": 864
+   }
+  },
+  {
+   "semilla": 43,
+   "n_test": 1634,
+   "alfa_fusion_tardia": 1.3,
+   "medape": {
+    "sin_fotos": 13.64,
+    "resnet50_12": 13.42,
+    "clip_12": 12.5,
+    "dinov2_12": 13.49,
+    "clip_completo": 11.85,
+    "dinov2_completo": 12.7,
+    "clip_y_dinov2_completo": 12.23,
+    "fusion_tardia_clip": 13.43
+   },
+   "contra_sin_fotos": {
+    "resnet50_12": {
+     "delta_pp": -0.22,
+     "ic95": [
+      -0.99,
+      0.64
+     ],
+     "wilcoxon_p": 0.0015895353823563224,
+     "avisos_donde_el_otro_acierta_mejor": 881,
+     "avisos_donde_el_campeon_acierta_mejor": 753
+    },
+    "clip_12": {
+     "delta_pp": -1.14,
+     "ic95": [
+      -1.87,
+      -0.06
+     ],
+     "wilcoxon_p": 1.782070369290536e-08,
+     "avisos_donde_el_otro_acierta_mejor": 902,
+     "avisos_donde_el_campeon_acierta_mejor": 732
+    },
+    "dinov2_12": {
+     "delta_pp": -0.16,
+     "ic95": [
+      -0.9,
+      0.74
+     ],
+     "wilcoxon_p": 1.7734796629348355e-06,
+     "avisos_donde_el_otro_acierta_mejor": 906,
+     "avisos_donde_el_campeon_acierta_mejor": 728
+    },
+    "clip_completo": {
+     "delta_pp": -1.79,
+     "ic95": [
+      -2.57,
+      -0.8
+     ],
+     "wilcoxon_p": 3.841436287337824e-12,
+     "avisos_donde_el_otro_acierta_mejor": 922,
+     "avisos_donde_el_campeon_acierta_mejor": 712
+    },
+    "dinov2_completo": {
+     "delta_pp": -0.94,
+     "ic95": [
+      -1.79,
+      0.05
+     ],
+     "wilcoxon_p": 4.248021770108199e-08,
+     "avisos_donde_el_otro_acierta_mejor": 893,
+     "avisos_donde_el_campeon_acierta_mejor": 741
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": -1.42,
+     "ic95": [
+      -2.23,
+      -0.49
+     ],
+     "wilcoxon_p": 1.5305116176748254e-12,
+     "avisos_donde_el_otro_acierta_mejor": 914,
+     "avisos_donde_el_campeon_acierta_mejor": 720
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": -0.22,
+     "ic95": [
+      -0.33,
+      0.13
+     ],
+     "wilcoxon_p": 1.0207417154987148e-22,
+     "avisos_donde_el_otro_acierta_mejor": 963,
+     "avisos_donde_el_campeon_acierta_mejor": 641
+    }
+   },
+   "contra_clip_completo": {
+    "sin_fotos": {
+     "delta_pp": 1.79,
+     "ic95": [
+      0.76,
+      2.62
+     ],
+     "wilcoxon_p": 3.841436287337824e-12,
+     "avisos_donde_el_otro_acierta_mejor": 712,
+     "avisos_donde_el_campeon_acierta_mejor": 922
+    },
+    "resnet50_12": {
+     "delta_pp": 1.58,
+     "ic95": [
+      0.72,
+      2.23
+     ],
+     "wilcoxon_p": 3.426473816103864e-08,
+     "avisos_donde_el_otro_acierta_mejor": 745,
+     "avisos_donde_el_campeon_acierta_mejor": 889
+    },
+    "clip_12": {
+     "delta_pp": 0.65,
+     "ic95": [
+      0.07,
+      1.3
+     ],
+     "wilcoxon_p": 0.015507891176611163,
+     "avisos_donde_el_otro_acierta_mejor": 785,
+     "avisos_donde_el_campeon_acierta_mejor": 849
+    },
+    "dinov2_12": {
+     "delta_pp": 1.64,
+     "ic95": [
+      0.81,
+      2.31
+     ],
+     "wilcoxon_p": 0.00019299473036600906,
+     "avisos_donde_el_otro_acierta_mejor": 768,
+     "avisos_donde_el_campeon_acierta_mejor": 866
+    },
+    "dinov2_completo": {
+     "delta_pp": 0.86,
+     "ic95": [
+      0.03,
+      1.56
+     ],
+     "wilcoxon_p": 0.025511466869873288,
+     "avisos_donde_el_otro_acierta_mejor": 784,
+     "avisos_donde_el_campeon_acierta_mejor": 850
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": 0.38,
+     "ic95": [
+      -0.2,
+      0.79
+     ],
+     "wilcoxon_p": 0.6327179636495662,
+     "avisos_donde_el_otro_acierta_mejor": 822,
+     "avisos_donde_el_campeon_acierta_mejor": 812
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": 1.58,
+     "ic95": [
+      0.64,
+      2.57
+     ],
+     "wilcoxon_p": 2.2645351961837208e-11,
+     "avisos_donde_el_otro_acierta_mejor": 719,
+     "avisos_donde_el_campeon_acierta_mejor": 915
+    }
+   },
+   "resnet_contra_clip_mismas_fotos": {
+    "delta_pp": 0.92,
+    "ic95": [
+     -0.03,
+     1.52
+    ],
+    "wilcoxon_p": 4.939275166281794e-05,
+    "avisos_donde_el_otro_acierta_mejor": 759,
+    "avisos_donde_el_campeon_acierta_mejor": 875
+   },
+   "dinov2_contra_clip_mismas_fotos": {
+    "delta_pp": 0.99,
+    "ic95": [
+     0.1,
+     1.58
+    ],
+    "wilcoxon_p": 0.01995492690533006,
+    "avisos_donde_el_otro_acierta_mejor": 779,
+    "avisos_donde_el_campeon_acierta_mejor": 855
+   }
+  },
+  {
+   "semilla": 44,
+   "n_test": 1633,
+   "alfa_fusion_tardia": 1.5,
+   "medape": {
+    "sin_fotos": 13.22,
+    "resnet50_12": 13.77,
+    "clip_12": 12.73,
+    "dinov2_12": 13.36,
+    "clip_completo": 11.94,
+    "dinov2_completo": 12.49,
+    "clip_y_dinov2_completo": 12.06,
+    "fusion_tardia_clip": 12.8
+   },
+   "contra_sin_fotos": {
+    "resnet50_12": {
+     "delta_pp": 0.55,
+     "ic95": [
+      -0.26,
+      1.37
+     ],
+     "wilcoxon_p": 0.3096020759875838,
+     "avisos_donde_el_otro_acierta_mejor": 855,
+     "avisos_donde_el_campeon_acierta_mejor": 778
+    },
+    "clip_12": {
+     "delta_pp": -0.49,
+     "ic95": [
+      -1.32,
+      0.57
+     ],
+     "wilcoxon_p": 2.2464153305292953e-05,
+     "avisos_donde_el_otro_acierta_mejor": 897,
+     "avisos_donde_el_campeon_acierta_mejor": 736
+    },
+    "dinov2_12": {
+     "delta_pp": 0.14,
+     "ic95": [
+      -0.63,
+      1.08
+     ],
+     "wilcoxon_p": 0.008072269556178374,
+     "avisos_donde_el_otro_acierta_mejor": 854,
+     "avisos_donde_el_campeon_acierta_mejor": 779
+    },
+    "clip_completo": {
+     "delta_pp": -1.29,
+     "ic95": [
+      -1.96,
+      -0.35
+     ],
+     "wilcoxon_p": 5.404944817343011e-10,
+     "avisos_donde_el_otro_acierta_mejor": 917,
+     "avisos_donde_el_campeon_acierta_mejor": 716
+    },
+    "dinov2_completo": {
+     "delta_pp": -0.73,
+     "ic95": [
+      -1.42,
+      0.19
+     ],
+     "wilcoxon_p": 5.266421491315783e-05,
+     "avisos_donde_el_otro_acierta_mejor": 893,
+     "avisos_donde_el_campeon_acierta_mejor": 740
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": -1.16,
+     "ic95": [
+      -1.88,
+      -0.3
+     ],
+     "wilcoxon_p": 1.077132729397326e-08,
+     "avisos_donde_el_otro_acierta_mejor": 900,
+     "avisos_donde_el_campeon_acierta_mejor": 733
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": -0.42,
+     "ic95": [
+      -0.64,
+      -0.03
+     ],
+     "wilcoxon_p": 1.5189922628133755e-21,
+     "avisos_donde_el_otro_acierta_mejor": 962,
+     "avisos_donde_el_campeon_acierta_mejor": 643
+    }
+   },
+   "contra_clip_completo": {
+    "sin_fotos": {
+     "delta_pp": 1.29,
+     "ic95": [
+      0.39,
+      1.99
+     ],
+     "wilcoxon_p": 5.404944817343011e-10,
+     "avisos_donde_el_otro_acierta_mejor": 716,
+     "avisos_donde_el_campeon_acierta_mejor": 917
+    },
+    "resnet50_12": {
+     "delta_pp": 1.83,
+     "ic95": [
+      1.0,
+      2.65
+     ],
+     "wilcoxon_p": 4.3858570611814284e-11,
+     "avisos_donde_el_otro_acierta_mejor": 691,
+     "avisos_donde_el_campeon_acierta_mejor": 941
+    },
+    "clip_12": {
+     "delta_pp": 0.79,
+     "ic95": [
+      0.14,
+      1.5
+     ],
+     "wilcoxon_p": 0.00010428464517683719,
+     "avisos_donde_el_otro_acierta_mejor": 756,
+     "avisos_donde_el_campeon_acierta_mejor": 877
+    },
+    "dinov2_12": {
+     "delta_pp": 1.43,
+     "ic95": [
+      0.58,
+      2.21
+     ],
+     "wilcoxon_p": 1.8011538444474628e-06,
+     "avisos_donde_el_otro_acierta_mejor": 753,
+     "avisos_donde_el_campeon_acierta_mejor": 880
+    },
+    "dinov2_completo": {
+     "delta_pp": 0.56,
+     "ic95": [
+      -0.16,
+      1.31
+     ],
+     "wilcoxon_p": 7.566182701687445e-05,
+     "avisos_donde_el_otro_acierta_mejor": 753,
+     "avisos_donde_el_campeon_acierta_mejor": 880
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": 0.12,
+     "ic95": [
+      -0.39,
+      0.57
+     ],
+     "wilcoxon_p": 0.8303430029952181,
+     "avisos_donde_el_otro_acierta_mejor": 817,
+     "avisos_donde_el_campeon_acierta_mejor": 816
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": 0.86,
+     "ic95": [
+      0.04,
+      1.66
+     ],
+     "wilcoxon_p": 1.37545263047617e-07,
+     "avisos_donde_el_otro_acierta_mejor": 731,
+     "avisos_donde_el_campeon_acierta_mejor": 902
+    }
+   },
+   "resnet_contra_clip_mismas_fotos": {
+    "delta_pp": 1.04,
+    "ic95": [
+     0.11,
+     1.85
+    ],
+    "wilcoxon_p": 6.45095787337434e-05,
+    "avisos_donde_el_otro_acierta_mejor": 757,
+    "avisos_donde_el_campeon_acierta_mejor": 876
+   },
+   "dinov2_contra_clip_mismas_fotos": {
+    "delta_pp": 0.63,
+    "ic95": [
+     -0.29,
+     1.38
+    ],
+    "wilcoxon_p": 0.01837986328236626,
+    "avisos_donde_el_otro_acierta_mejor": 784,
+    "avisos_donde_el_campeon_acierta_mejor": 849
+   }
+  },
+  {
+   "semilla": 45,
+   "n_test": 1634,
+   "alfa_fusion_tardia": 1.5,
+   "medape": {
+    "sin_fotos": 13.22,
+    "resnet50_12": 13.46,
+    "clip_12": 12.46,
+    "dinov2_12": 12.9,
+    "clip_completo": 12.08,
+    "dinov2_completo": 12.32,
+    "clip_y_dinov2_completo": 12.46,
+    "fusion_tardia_clip": 12.67
+   },
+   "contra_sin_fotos": {
+    "resnet50_12": {
+     "delta_pp": 0.24,
+     "ic95": [
+      -0.78,
+      0.9
+     ],
+     "wilcoxon_p": 0.06868538820424515,
+     "avisos_donde_el_otro_acierta_mejor": 862,
+     "avisos_donde_el_campeon_acierta_mejor": 772
+    },
+    "clip_12": {
+     "delta_pp": -0.76,
+     "ic95": [
+      -1.89,
+      -0.02
+     ],
+     "wilcoxon_p": 2.5250370024362903e-05,
+     "avisos_donde_el_otro_acierta_mejor": 879,
+     "avisos_donde_el_campeon_acierta_mejor": 755
+    },
+    "dinov2_12": {
+     "delta_pp": -0.33,
+     "ic95": [
+      -1.35,
+      0.42
+     ],
+     "wilcoxon_p": 0.0006164282958885766,
+     "avisos_donde_el_otro_acierta_mejor": 896,
+     "avisos_donde_el_campeon_acierta_mejor": 738
+    },
+    "clip_completo": {
+     "delta_pp": -1.15,
+     "ic95": [
+      -2.06,
+      -0.34
+     ],
+     "wilcoxon_p": 3.1675757574449635e-05,
+     "avisos_donde_el_otro_acierta_mejor": 874,
+     "avisos_donde_el_campeon_acierta_mejor": 760
+    },
+    "dinov2_completo": {
+     "delta_pp": -0.9,
+     "ic95": [
+      -1.84,
+      0.03
+     ],
+     "wilcoxon_p": 2.5121717345134356e-05,
+     "avisos_donde_el_otro_acierta_mejor": 894,
+     "avisos_donde_el_campeon_acierta_mejor": 740
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": -0.76,
+     "ic95": [
+      -1.87,
+      0.03
+     ],
+     "wilcoxon_p": 4.122959819737482e-06,
+     "avisos_donde_el_otro_acierta_mejor": 900,
+     "avisos_donde_el_campeon_acierta_mejor": 734
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": -0.55,
+     "ic95": [
+      -1.1,
+      -0.22
+     ],
+     "wilcoxon_p": 1.9342842402828614e-14,
+     "avisos_donde_el_otro_acierta_mejor": 932,
+     "avisos_donde_el_campeon_acierta_mejor": 667
+    }
+   },
+   "contra_clip_completo": {
+    "sin_fotos": {
+     "delta_pp": 1.15,
+     "ic95": [
+      0.29,
+      2.07
+     ],
+     "wilcoxon_p": 3.1675757574449635e-05,
+     "avisos_donde_el_otro_acierta_mejor": 760,
+     "avisos_donde_el_campeon_acierta_mejor": 874
+    },
+    "resnet50_12": {
+     "delta_pp": 1.38,
+     "ic95": [
+      0.48,
+      2.08
+     ],
+     "wilcoxon_p": 0.0003572478327105788,
+     "avisos_donde_el_otro_acierta_mejor": 764,
+     "avisos_donde_el_campeon_acierta_mejor": 870
+    },
+    "clip_12": {
+     "delta_pp": 0.39,
+     "ic95": [
+      -0.39,
+      0.88
+     ],
+     "wilcoxon_p": 0.9490270949289245,
+     "avisos_donde_el_otro_acierta_mejor": 799,
+     "avisos_donde_el_campeon_acierta_mejor": 835
+    },
+    "dinov2_12": {
+     "delta_pp": 0.82,
+     "ic95": [
+      -0.12,
+      1.49
+     ],
+     "wilcoxon_p": 0.4079795406129282,
+     "avisos_donde_el_otro_acierta_mejor": 823,
+     "avisos_donde_el_campeon_acierta_mejor": 811
+    },
+    "dinov2_completo": {
+     "delta_pp": 0.24,
+     "ic95": [
+      -0.5,
+      1.04
+     ],
+     "wilcoxon_p": 0.8369608860262286,
+     "avisos_donde_el_otro_acierta_mejor": 804,
+     "avisos_donde_el_campeon_acierta_mejor": 830
+    },
+    "clip_y_dinov2_completo": {
+     "delta_pp": 0.39,
+     "ic95": [
+      -0.29,
+      0.79
+     ],
+     "wilcoxon_p": 0.13217376516931234,
+     "avisos_donde_el_otro_acierta_mejor": 860,
+     "avisos_donde_el_campeon_acierta_mejor": 774
+    },
+    "fusion_tardia_clip": {
+     "delta_pp": 0.6,
+     "ic95": [
+      -0.31,
+      1.3
+     ],
+     "wilcoxon_p": 0.00943985645695372,
+     "avisos_donde_el_otro_acierta_mejor": 788,
+     "avisos_donde_el_campeon_acierta_mejor": 846
+    }
+   },
+   "resnet_contra_clip_mismas_fotos": {
+    "delta_pp": 1.0,
+    "ic95": [
+     0.2,
+     1.82
+    ],
+    "wilcoxon_p": 0.00015708231729914606,
+    "avisos_donde_el_otro_acierta_mejor": 741,
+    "avisos_donde_el_campeon_acierta_mejor": 893
+   },
+   "dinov2_contra_clip_mismas_fotos": {
+    "delta_pp": 0.43,
+    "ic95": [
+     -0.35,
+     1.3
+    ],
+    "wilcoxon_p": 0.16508841588454204,
+    "avisos_donde_el_otro_acierta_mejor": 790,
+    "avisos_donde_el_campeon_acierta_mejor": 844
+   }
+  }
+ ]
+}

@@ -1,0 +1,1611 @@
+{
+ "fecha": "2026-10-28",
+ "alcance": "la_plata",
+ "n": 8157,
+ "semillas": [
+  42,
+  43,
+  44,
+  45
+ ],
+ "repeticiones_permutacion": 5,
+ "resumen": {
+  "superficie": {
+   "columnas": [
+    "area_total",
+    "area_cubierta",
+    "descubierta",
+    "cubierta_faltante"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.81,
+    1.76,
+    1.45,
+    0.99
+   ],
+   "ablacion_delta_pp_media": 1.25,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.07,
+     1.62
+    ],
+    [
+     0.81,
+     2.29
+    ],
+    [
+     0.69,
+     2.15
+    ],
+    [
+     0.27,
+     1.64
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    6.008046142865674e-08,
+    9.520908924556848e-08,
+    2.0776634546311753e-11,
+    2.973616049603442e-07
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 19.75
+  },
+  "dormitorios y baños": {
+   "columnas": [
+    "habitaciones",
+    "banos"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.16,
+    0.25,
+    -0.16,
+    -0.2
+   ],
+   "ablacion_delta_pp_media": 0.01,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.25,
+     0.55
+    ],
+    [
+     -0.33,
+     0.66
+    ],
+    [
+     -0.69,
+     0.25
+    ],
+    [
+     -0.67,
+     0.22
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.7662608558184284,
+    0.03180003521120633,
+    0.30231411157165167,
+    0.2096471981816963
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 1.01
+  },
+  "antigüedad": {
+   "columnas": [
+    "antiguedad"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.09,
+    0.26,
+    0.08,
+    -0.06
+   ],
+   "ablacion_delta_pp_media": 0.09,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.36,
+     0.46
+    ],
+    [
+     -0.3,
+     0.66
+    ],
+    [
+     -0.33,
+     0.39
+    ],
+    [
+     -0.44,
+     0.28
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.6658085190332796,
+    0.013233027408456749,
+    0.1990057147701373,
+    0.27179085166091854
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.94
+  },
+  "cochera y pileta": {
+   "columnas": [
+    "cochera",
+    "pileta"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.54,
+    0.65,
+    0.06,
+    0.46
+   ],
+   "ablacion_delta_pp_media": 0.43,
+   "ablacion_ic95_por_semilla": [
+    [
+     0.0,
+     0.97
+    ],
+    [
+     -0.03,
+     1.03
+    ],
+    [
+     -0.36,
+     0.64
+    ],
+    [
+     -0.04,
+     0.77
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.0010589759650273109,
+    0.042009943723658204,
+    0.0012181396103535524,
+    1.1343338442582352e-06
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.8
+  },
+  "atributos de la descripción": {
+   "columnas": [
+    "attr_parrilla",
+    "attr_quincho",
+    "attr_lavadero",
+    "attr_patio",
+    "attr_jardin",
+    "attr_terraza",
+    "attr_balcon",
+    "attr_aire",
+    "attr_calefaccion",
+    "attr_placard",
+    "attr_vestidor",
+    "attr_suite",
+    "attr_toilette",
+    "attr_luminoso",
+    "attr_a_estrenar",
+    "attr_a_refaccionar",
+    "attr_apto_credito",
+    "attr_amoblado",
+    "attr_seguridad",
+    "attr_amenities",
+    "attr_parquet",
+    "attr_porcelanato"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.2,
+    0.41,
+    -0.18,
+    -0.13
+   ],
+   "ablacion_delta_pp_media": 0.07,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.19,
+     0.63
+    ],
+    [
+     -0.16,
+     0.71
+    ],
+    [
+     -0.48,
+     0.31
+    ],
+    [
+     -0.49,
+     0.2
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.21152176555929136,
+    0.14484446460713238,
+    0.7035060862055025,
+    0.2215162143292415
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.23
+  },
+  "tipo de propiedad": {
+   "columnas": [
+    "tipo_Casa",
+    "tipo_Departamento",
+    "tipo_Duplex",
+    "tipo_PH"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    -0.01,
+    0.43,
+    -0.0,
+    0.19
+   ],
+   "ablacion_delta_pp_media": 0.15,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.3,
+     0.39
+    ],
+    [
+     -0.16,
+     0.74
+    ],
+    [
+     -0.47,
+     0.39
+    ],
+    [
+     -0.24,
+     0.49
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.5089539002087662,
+    0.14967326322645783,
+    0.34355516286552945,
+    0.1440370136406409
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.85
+  },
+  "coordenadas": {
+   "columnas": [
+    "lat",
+    "lon"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.04,
+    0.16,
+    -0.12,
+    0.08
+   ],
+   "ablacion_delta_pp_media": 0.04,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.31,
+     0.49
+    ],
+    [
+     -0.35,
+     0.51
+    ],
+    [
+     -0.51,
+     0.55
+    ],
+    [
+     -0.34,
+     0.45
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.9483536683268018,
+    0.6429389358640951,
+    0.1905705942968362,
+    0.028315361018709753
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.76
+  },
+  "distancia al centro": {
+   "columnas": [
+    "dist_centro"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.14,
+    0.38,
+    -0.32,
+    -0.24
+   ],
+   "ablacion_delta_pp_media": -0.01,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.21,
+     0.53
+    ],
+    [
+     -0.22,
+     0.63
+    ],
+    [
+     -0.58,
+     0.11
+    ],
+    [
+     -0.68,
+     0.05
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.8105146542590985,
+    0.05792226513333691,
+    0.6834800211571035,
+    0.10418444590990233
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 1.03
+  },
+  "servicios cercanos": {
+   "columnas": [
+    "dist_escuela",
+    "dist_supermercado",
+    "dist_hospital",
+    "dist_plaza",
+    "dist_transporte",
+    "n_escuela_500m",
+    "n_supermercado_500m",
+    "n_hospital_500m",
+    "n_plaza_500m",
+    "n_transporte_500m"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.02,
+    0.41,
+    -0.1,
+    0.26
+   ],
+   "ablacion_delta_pp_media": 0.15,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.42,
+     0.52
+    ],
+    [
+     -0.31,
+     0.67
+    ],
+    [
+     -0.51,
+     0.18
+    ],
+    [
+     -0.21,
+     0.8
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.10737081381211035,
+    0.029743223840727716,
+    0.03328025318112926,
+    0.0005537258830394408
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.61
+  },
+  "nivel zonal (USD/m² de los vecinos)": {
+   "columnas": [
+    "zona_usd_m2_k15",
+    "zona_usd_m2_k50"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    0.14,
+    0.43,
+    0.03,
+    -0.0
+   ],
+   "ablacion_delta_pp_media": 0.15,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.21,
+     0.5
+    ],
+    [
+     -0.15,
+     0.76
+    ],
+    [
+     -0.27,
+     0.41
+    ],
+    [
+     -0.42,
+     0.33
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.013977897154937769,
+    0.4043360215917793,
+    0.3999563496155364,
+    0.031996740630729874
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 0.52
+  },
+  "rasgo de mercado": {
+   "columnas": [
+    "log10_mercado"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    -0.05,
+    -0.23,
+    -0.26,
+    0.31
+   ],
+   "ablacion_delta_pp_media": -0.06,
+   "ablacion_ic95_por_semilla": [
+    [
+     -0.59,
+     0.52
+    ],
+    [
+     -0.91,
+     0.22
+    ],
+    [
+     -0.76,
+     0.23
+    ],
+    [
+     -0.25,
+     0.72
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    0.3294694232725771,
+    0.8615655336363979,
+    0.02063551655880566,
+    0.37516046547852744
+   ],
+   "aporte_demostrado": false,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 5.17
+  },
+  "fotos": {
+   "columnas": [
+    "vis_0",
+    "vis_1",
+    "vis_2",
+    "vis_3",
+    "vis_4",
+    "vis_5",
+    "vis_6",
+    "vis_7",
+    "vis_8",
+    "vis_9",
+    "vis_10",
+    "vis_11",
+    "vis_12",
+    "vis_13",
+    "vis_14",
+    "vis_15"
+   ],
+   "ablacion_delta_pp_por_semilla": [
+    1.06,
+    1.87,
+    0.93,
+    1.22
+   ],
+   "ablacion_delta_pp_media": 1.27,
+   "ablacion_ic95_por_semilla": [
+    [
+     0.15,
+     2.17
+    ],
+    [
+     0.66,
+     2.58
+    ],
+    [
+     0.06,
+     1.92
+    ],
+    [
+     0.4,
+     2.13
+    ]
+   ],
+   "ablacion_wilcoxon_p_por_semilla": [
+    9.415363840014509e-09,
+    5.029257088252047e-13,
+    5.475743028153989e-10,
+    3.1120491739254154e-05
+   ],
+   "aporte_demostrado": true,
+   "sacarlo_mejora": false,
+   "permutacion_suba_pp_media": 9.35
+  }
+ },
+ "filas": [
+  {
+   "semilla": 42,
+   "n_test": 1633,
+   "medape_completo": 11.76,
+   "ablacion": {
+    "superficie": {
+     "delta_pp": 0.81,
+     "ic95": [
+      -0.07,
+      1.62
+     ],
+     "wilcoxon_p": 6.008046142865674e-08,
+     "avisos_donde_el_otro_acierta_mejor": 727,
+     "avisos_donde_el_campeon_acierta_mejor": 906,
+     "columnas": [
+      "area_total",
+      "area_cubierta",
+      "descubierta",
+      "cubierta_faltante"
+     ]
+    },
+    "dormitorios y baños": {
+     "delta_pp": 0.16,
+     "ic95": [
+      -0.25,
+      0.55
+     ],
+     "wilcoxon_p": 0.7662608558184284,
+     "avisos_donde_el_otro_acierta_mejor": 819,
+     "avisos_donde_el_campeon_acierta_mejor": 814,
+     "columnas": [
+      "habitaciones",
+      "banos"
+     ]
+    },
+    "antigüedad": {
+     "delta_pp": 0.09,
+     "ic95": [
+      -0.36,
+      0.46
+     ],
+     "wilcoxon_p": 0.6658085190332796,
+     "avisos_donde_el_otro_acierta_mejor": 815,
+     "avisos_donde_el_campeon_acierta_mejor": 818,
+     "columnas": [
+      "antiguedad"
+     ]
+    },
+    "cochera y pileta": {
+     "delta_pp": 0.54,
+     "ic95": [
+      0.0,
+      0.97
+     ],
+     "wilcoxon_p": 0.0010589759650273109,
+     "avisos_donde_el_otro_acierta_mejor": 764,
+     "avisos_donde_el_campeon_acierta_mejor": 869,
+     "columnas": [
+      "cochera",
+      "pileta"
+     ]
+    },
+    "atributos de la descripción": {
+     "delta_pp": 0.2,
+     "ic95": [
+      -0.19,
+      0.63
+     ],
+     "wilcoxon_p": 0.21152176555929136,
+     "avisos_donde_el_otro_acierta_mejor": 796,
+     "avisos_donde_el_campeon_acierta_mejor": 837,
+     "columnas": [
+      "attr_parrilla",
+      "attr_quincho",
+      "attr_lavadero",
+      "attr_patio",
+      "attr_jardin",
+      "attr_terraza",
+      "attr_balcon",
+      "attr_aire",
+      "attr_calefaccion",
+      "attr_placard",
+      "attr_vestidor",
+      "attr_suite",
+      "attr_toilette",
+      "attr_luminoso",
+      "attr_a_estrenar",
+      "attr_a_refaccionar",
+      "attr_apto_credito",
+      "attr_amoblado",
+      "attr_seguridad",
+      "attr_amenities",
+      "attr_parquet",
+      "attr_porcelanato"
+     ]
+    },
+    "tipo de propiedad": {
+     "delta_pp": -0.01,
+     "ic95": [
+      -0.3,
+      0.39
+     ],
+     "wilcoxon_p": 0.5089539002087662,
+     "avisos_donde_el_otro_acierta_mejor": 796,
+     "avisos_donde_el_campeon_acierta_mejor": 837,
+     "columnas": [
+      "tipo_Casa",
+      "tipo_Departamento",
+      "tipo_Duplex",
+      "tipo_PH"
+     ]
+    },
+    "coordenadas": {
+     "delta_pp": 0.04,
+     "ic95": [
+      -0.31,
+      0.49
+     ],
+     "wilcoxon_p": 0.9483536683268018,
+     "avisos_donde_el_otro_acierta_mejor": 814,
+     "avisos_donde_el_campeon_acierta_mejor": 819,
+     "columnas": [
+      "lat",
+      "lon"
+     ]
+    },
+    "distancia al centro": {
+     "delta_pp": 0.14,
+     "ic95": [
+      -0.21,
+      0.53
+     ],
+     "wilcoxon_p": 0.8105146542590985,
+     "avisos_donde_el_otro_acierta_mejor": 805,
+     "avisos_donde_el_campeon_acierta_mejor": 828,
+     "columnas": [
+      "dist_centro"
+     ]
+    },
+    "servicios cercanos": {
+     "delta_pp": 0.02,
+     "ic95": [
+      -0.42,
+      0.52
+     ],
+     "wilcoxon_p": 0.10737081381211035,
+     "avisos_donde_el_otro_acierta_mejor": 776,
+     "avisos_donde_el_campeon_acierta_mejor": 857,
+     "columnas": [
+      "dist_escuela",
+      "dist_supermercado",
+      "dist_hospital",
+      "dist_plaza",
+      "dist_transporte",
+      "n_escuela_500m",
+      "n_supermercado_500m",
+      "n_hospital_500m",
+      "n_plaza_500m",
+      "n_transporte_500m"
+     ]
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "delta_pp": 0.14,
+     "ic95": [
+      -0.21,
+      0.5
+     ],
+     "wilcoxon_p": 0.013977897154937769,
+     "avisos_donde_el_otro_acierta_mejor": 780,
+     "avisos_donde_el_campeon_acierta_mejor": 853,
+     "columnas": [
+      "zona_usd_m2_k15",
+      "zona_usd_m2_k50"
+     ]
+    },
+    "rasgo de mercado": {
+     "delta_pp": -0.05,
+     "ic95": [
+      -0.59,
+      0.52
+     ],
+     "wilcoxon_p": 0.3294694232725771,
+     "avisos_donde_el_otro_acierta_mejor": 829,
+     "avisos_donde_el_campeon_acierta_mejor": 804,
+     "columnas": [
+      "log10_mercado"
+     ]
+    },
+    "fotos": {
+     "delta_pp": 1.06,
+     "ic95": [
+      0.15,
+      2.17
+     ],
+     "wilcoxon_p": 9.415363840014509e-09,
+     "avisos_donde_el_otro_acierta_mejor": 733,
+     "avisos_donde_el_campeon_acierta_mejor": 900,
+     "columnas": [
+      "vis_0",
+      "vis_1",
+      "vis_2",
+      "vis_3",
+      "vis_4",
+      "vis_5",
+      "vis_6",
+      "vis_7",
+      "vis_8",
+      "vis_9",
+      "vis_10",
+      "vis_11",
+      "vis_12",
+      "vis_13",
+      "vis_14",
+      "vis_15"
+     ]
+    }
+   },
+   "permutacion": {
+    "superficie": {
+     "suba_pp": 20.49,
+     "desvio": 0.53
+    },
+    "dormitorios y baños": {
+     "suba_pp": 0.78,
+     "desvio": 0.24
+    },
+    "antigüedad": {
+     "suba_pp": 0.86,
+     "desvio": 0.16
+    },
+    "cochera y pileta": {
+     "suba_pp": 0.77,
+     "desvio": 0.08
+    },
+    "atributos de la descripción": {
+     "suba_pp": 0.25,
+     "desvio": 0.08
+    },
+    "tipo de propiedad": {
+     "suba_pp": 0.83,
+     "desvio": 0.1
+    },
+    "coordenadas": {
+     "suba_pp": 0.87,
+     "desvio": 0.11
+    },
+    "distancia al centro": {
+     "suba_pp": 1.38,
+     "desvio": 0.17
+    },
+    "servicios cercanos": {
+     "suba_pp": 0.44,
+     "desvio": 0.05
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "suba_pp": 0.49,
+     "desvio": 0.21
+    },
+    "rasgo de mercado": {
+     "suba_pp": 5.24,
+     "desvio": 0.44
+    },
+    "fotos": {
+     "suba_pp": 9.15,
+     "desvio": 0.31
+    }
+   }
+  },
+  {
+   "semilla": 43,
+   "n_test": 1634,
+   "medape_completo": 11.88,
+   "ablacion": {
+    "superficie": {
+     "delta_pp": 1.76,
+     "ic95": [
+      0.81,
+      2.29
+     ],
+     "wilcoxon_p": 9.520908924556848e-08,
+     "avisos_donde_el_otro_acierta_mejor": 729,
+     "avisos_donde_el_campeon_acierta_mejor": 905,
+     "columnas": [
+      "area_total",
+      "area_cubierta",
+      "descubierta",
+      "cubierta_faltante"
+     ]
+    },
+    "dormitorios y baños": {
+     "delta_pp": 0.25,
+     "ic95": [
+      -0.33,
+      0.66
+     ],
+     "wilcoxon_p": 0.03180003521120633,
+     "avisos_donde_el_otro_acierta_mejor": 786,
+     "avisos_donde_el_campeon_acierta_mejor": 848,
+     "columnas": [
+      "habitaciones",
+      "banos"
+     ]
+    },
+    "antigüedad": {
+     "delta_pp": 0.26,
+     "ic95": [
+      -0.3,
+      0.66
+     ],
+     "wilcoxon_p": 0.013233027408456749,
+     "avisos_donde_el_otro_acierta_mejor": 765,
+     "avisos_donde_el_campeon_acierta_mejor": 869,
+     "columnas": [
+      "antiguedad"
+     ]
+    },
+    "cochera y pileta": {
+     "delta_pp": 0.65,
+     "ic95": [
+      -0.03,
+      1.03
+     ],
+     "wilcoxon_p": 0.042009943723658204,
+     "avisos_donde_el_otro_acierta_mejor": 797,
+     "avisos_donde_el_campeon_acierta_mejor": 837,
+     "columnas": [
+      "cochera",
+      "pileta"
+     ]
+    },
+    "atributos de la descripción": {
+     "delta_pp": 0.41,
+     "ic95": [
+      -0.16,
+      0.71
+     ],
+     "wilcoxon_p": 0.14484446460713238,
+     "avisos_donde_el_otro_acierta_mejor": 792,
+     "avisos_donde_el_campeon_acierta_mejor": 842,
+     "columnas": [
+      "attr_parrilla",
+      "attr_quincho",
+      "attr_lavadero",
+      "attr_patio",
+      "attr_jardin",
+      "attr_terraza",
+      "attr_balcon",
+      "attr_aire",
+      "attr_calefaccion",
+      "attr_placard",
+      "attr_vestidor",
+      "attr_suite",
+      "attr_toilette",
+      "attr_luminoso",
+      "attr_a_estrenar",
+      "attr_a_refaccionar",
+      "attr_apto_credito",
+      "attr_amoblado",
+      "attr_seguridad",
+      "attr_amenities",
+      "attr_parquet",
+      "attr_porcelanato"
+     ]
+    },
+    "tipo de propiedad": {
+     "delta_pp": 0.43,
+     "ic95": [
+      -0.16,
+      0.74
+     ],
+     "wilcoxon_p": 0.14967326322645783,
+     "avisos_donde_el_otro_acierta_mejor": 800,
+     "avisos_donde_el_campeon_acierta_mejor": 834,
+     "columnas": [
+      "tipo_Casa",
+      "tipo_Departamento",
+      "tipo_Duplex",
+      "tipo_PH"
+     ]
+    },
+    "coordenadas": {
+     "delta_pp": 0.16,
+     "ic95": [
+      -0.35,
+      0.51
+     ],
+     "wilcoxon_p": 0.6429389358640951,
+     "avisos_donde_el_otro_acierta_mejor": 794,
+     "avisos_donde_el_campeon_acierta_mejor": 840,
+     "columnas": [
+      "lat",
+      "lon"
+     ]
+    },
+    "distancia al centro": {
+     "delta_pp": 0.38,
+     "ic95": [
+      -0.22,
+      0.63
+     ],
+     "wilcoxon_p": 0.05792226513333691,
+     "avisos_donde_el_otro_acierta_mejor": 794,
+     "avisos_donde_el_campeon_acierta_mejor": 840,
+     "columnas": [
+      "dist_centro"
+     ]
+    },
+    "servicios cercanos": {
+     "delta_pp": 0.41,
+     "ic95": [
+      -0.31,
+      0.67
+     ],
+     "wilcoxon_p": 0.029743223840727716,
+     "avisos_donde_el_otro_acierta_mejor": 784,
+     "avisos_donde_el_campeon_acierta_mejor": 850,
+     "columnas": [
+      "dist_escuela",
+      "dist_supermercado",
+      "dist_hospital",
+      "dist_plaza",
+      "dist_transporte",
+      "n_escuela_500m",
+      "n_supermercado_500m",
+      "n_hospital_500m",
+      "n_plaza_500m",
+      "n_transporte_500m"
+     ]
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "delta_pp": 0.43,
+     "ic95": [
+      -0.15,
+      0.76
+     ],
+     "wilcoxon_p": 0.4043360215917793,
+     "avisos_donde_el_otro_acierta_mejor": 800,
+     "avisos_donde_el_campeon_acierta_mejor": 834,
+     "columnas": [
+      "zona_usd_m2_k15",
+      "zona_usd_m2_k50"
+     ]
+    },
+    "rasgo de mercado": {
+     "delta_pp": -0.23,
+     "ic95": [
+      -0.91,
+      0.22
+     ],
+     "wilcoxon_p": 0.8615655336363979,
+     "avisos_donde_el_otro_acierta_mejor": 821,
+     "avisos_donde_el_campeon_acierta_mejor": 813,
+     "columnas": [
+      "log10_mercado"
+     ]
+    },
+    "fotos": {
+     "delta_pp": 1.87,
+     "ic95": [
+      0.66,
+      2.58
+     ],
+     "wilcoxon_p": 5.029257088252047e-13,
+     "avisos_donde_el_otro_acierta_mejor": 700,
+     "avisos_donde_el_campeon_acierta_mejor": 934,
+     "columnas": [
+      "vis_0",
+      "vis_1",
+      "vis_2",
+      "vis_3",
+      "vis_4",
+      "vis_5",
+      "vis_6",
+      "vis_7",
+      "vis_8",
+      "vis_9",
+      "vis_10",
+      "vis_11",
+      "vis_12",
+      "vis_13",
+      "vis_14",
+      "vis_15"
+     ]
+    }
+   },
+   "permutacion": {
+    "superficie": {
+     "suba_pp": 19.54,
+     "desvio": 0.47
+    },
+    "dormitorios y baños": {
+     "suba_pp": 1.26,
+     "desvio": 0.12
+    },
+    "antigüedad": {
+     "suba_pp": 1.05,
+     "desvio": 0.27
+    },
+    "cochera y pileta": {
+     "suba_pp": 0.97,
+     "desvio": 0.12
+    },
+    "atributos de la descripción": {
+     "suba_pp": 0.51,
+     "desvio": 0.05
+    },
+    "tipo de propiedad": {
+     "suba_pp": 0.77,
+     "desvio": 0.2
+    },
+    "coordenadas": {
+     "suba_pp": 1.22,
+     "desvio": 0.16
+    },
+    "distancia al centro": {
+     "suba_pp": 1.22,
+     "desvio": 0.16
+    },
+    "servicios cercanos": {
+     "suba_pp": 0.96,
+     "desvio": 0.16
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "suba_pp": 0.91,
+     "desvio": 0.06
+    },
+    "rasgo de mercado": {
+     "suba_pp": 5.55,
+     "desvio": 0.37
+    },
+    "fotos": {
+     "suba_pp": 9.98,
+     "desvio": 0.36
+    }
+   }
+  },
+  {
+   "semilla": 44,
+   "n_test": 1633,
+   "medape_completo": 12.13,
+   "ablacion": {
+    "superficie": {
+     "delta_pp": 1.45,
+     "ic95": [
+      0.69,
+      2.15
+     ],
+     "wilcoxon_p": 2.0776634546311753e-11,
+     "avisos_donde_el_otro_acierta_mejor": 713,
+     "avisos_donde_el_campeon_acierta_mejor": 920,
+     "columnas": [
+      "area_total",
+      "area_cubierta",
+      "descubierta",
+      "cubierta_faltante"
+     ]
+    },
+    "dormitorios y baños": {
+     "delta_pp": -0.16,
+     "ic95": [
+      -0.69,
+      0.25
+     ],
+     "wilcoxon_p": 0.30231411157165167,
+     "avisos_donde_el_otro_acierta_mejor": 783,
+     "avisos_donde_el_campeon_acierta_mejor": 850,
+     "columnas": [
+      "habitaciones",
+      "banos"
+     ]
+    },
+    "antigüedad": {
+     "delta_pp": 0.08,
+     "ic95": [
+      -0.33,
+      0.39
+     ],
+     "wilcoxon_p": 0.1990057147701373,
+     "avisos_donde_el_otro_acierta_mejor": 778,
+     "avisos_donde_el_campeon_acierta_mejor": 855,
+     "columnas": [
+      "antiguedad"
+     ]
+    },
+    "cochera y pileta": {
+     "delta_pp": 0.06,
+     "ic95": [
+      -0.36,
+      0.64
+     ],
+     "wilcoxon_p": 0.0012181396103535524,
+     "avisos_donde_el_otro_acierta_mejor": 771,
+     "avisos_donde_el_campeon_acierta_mejor": 862,
+     "columnas": [
+      "cochera",
+      "pileta"
+     ]
+    },
+    "atributos de la descripción": {
+     "delta_pp": -0.18,
+     "ic95": [
+      -0.48,
+      0.31
+     ],
+     "wilcoxon_p": 0.7035060862055025,
+     "avisos_donde_el_otro_acierta_mejor": 827,
+     "avisos_donde_el_campeon_acierta_mejor": 806,
+     "columnas": [
+      "attr_parrilla",
+      "attr_quincho",
+      "attr_lavadero",
+      "attr_patio",
+      "attr_jardin",
+      "attr_terraza",
+      "attr_balcon",
+      "attr_aire",
+      "attr_calefaccion",
+      "attr_placard",
+      "attr_vestidor",
+      "attr_suite",
+      "attr_toilette",
+      "attr_luminoso",
+      "attr_a_estrenar",
+      "attr_a_refaccionar",
+      "attr_apto_credito",
+      "attr_amoblado",
+      "attr_seguridad",
+      "attr_amenities",
+      "attr_parquet",
+      "attr_porcelanato"
+     ]
+    },
+    "tipo de propiedad": {
+     "delta_pp": -0.0,
+     "ic95": [
+      -0.47,
+      0.39
+     ],
+     "wilcoxon_p": 0.34355516286552945,
+     "avisos_donde_el_otro_acierta_mejor": 817,
+     "avisos_donde_el_campeon_acierta_mejor": 816,
+     "columnas": [
+      "tipo_Casa",
+      "tipo_Departamento",
+      "tipo_Duplex",
+      "tipo_PH"
+     ]
+    },
+    "coordenadas": {
+     "delta_pp": -0.12,
+     "ic95": [
+      -0.51,
+      0.55
+     ],
+     "wilcoxon_p": 0.1905705942968362,
+     "avisos_donde_el_otro_acierta_mejor": 797,
+     "avisos_donde_el_campeon_acierta_mejor": 836,
+     "columnas": [
+      "lat",
+      "lon"
+     ]
+    },
+    "distancia al centro": {
+     "delta_pp": -0.32,
+     "ic95": [
+      -0.58,
+      0.11
+     ],
+     "wilcoxon_p": 0.6834800211571035,
+     "avisos_donde_el_otro_acierta_mejor": 831,
+     "avisos_donde_el_campeon_acierta_mejor": 802,
+     "columnas": [
+      "dist_centro"
+     ]
+    },
+    "servicios cercanos": {
+     "delta_pp": -0.1,
+     "ic95": [
+      -0.51,
+      0.18
+     ],
+     "wilcoxon_p": 0.03328025318112926,
+     "avisos_donde_el_otro_acierta_mejor": 789,
+     "avisos_donde_el_campeon_acierta_mejor": 844,
+     "columnas": [
+      "dist_escuela",
+      "dist_supermercado",
+      "dist_hospital",
+      "dist_plaza",
+      "dist_transporte",
+      "n_escuela_500m",
+      "n_supermercado_500m",
+      "n_hospital_500m",
+      "n_plaza_500m",
+      "n_transporte_500m"
+     ]
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "delta_pp": 0.03,
+     "ic95": [
+      -0.27,
+      0.41
+     ],
+     "wilcoxon_p": 0.3999563496155364,
+     "avisos_donde_el_otro_acierta_mejor": 811,
+     "avisos_donde_el_campeon_acierta_mejor": 822,
+     "columnas": [
+      "zona_usd_m2_k15",
+      "zona_usd_m2_k50"
+     ]
+    },
+    "rasgo de mercado": {
+     "delta_pp": -0.26,
+     "ic95": [
+      -0.76,
+      0.23
+     ],
+     "wilcoxon_p": 0.02063551655880566,
+     "avisos_donde_el_otro_acierta_mejor": 780,
+     "avisos_donde_el_campeon_acierta_mejor": 853,
+     "columnas": [
+      "log10_mercado"
+     ]
+    },
+    "fotos": {
+     "delta_pp": 0.93,
+     "ic95": [
+      0.06,
+      1.92
+     ],
+     "wilcoxon_p": 5.475743028153989e-10,
+     "avisos_donde_el_otro_acierta_mejor": 716,
+     "avisos_donde_el_campeon_acierta_mejor": 917,
+     "columnas": [
+      "vis_0",
+      "vis_1",
+      "vis_2",
+      "vis_3",
+      "vis_4",
+      "vis_5",
+      "vis_6",
+      "vis_7",
+      "vis_8",
+      "vis_9",
+      "vis_10",
+      "vis_11",
+      "vis_12",
+      "vis_13",
+      "vis_14",
+      "vis_15"
+     ]
+    }
+   },
+   "permutacion": {
+    "superficie": {
+     "suba_pp": 19.25,
+     "desvio": 1.02
+    },
+    "dormitorios y baños": {
+     "suba_pp": 1.0,
+     "desvio": 0.13
+    },
+    "antigüedad": {
+     "suba_pp": 0.83,
+     "desvio": 0.25
+    },
+    "cochera y pileta": {
+     "suba_pp": 0.7,
+     "desvio": 0.16
+    },
+    "atributos de la descripción": {
+     "suba_pp": 0.2,
+     "desvio": 0.07
+    },
+    "tipo de propiedad": {
+     "suba_pp": 0.71,
+     "desvio": 0.14
+    },
+    "coordenadas": {
+     "suba_pp": 0.53,
+     "desvio": 0.13
+    },
+    "distancia al centro": {
+     "suba_pp": 0.92,
+     "desvio": 0.16
+    },
+    "servicios cercanos": {
+     "suba_pp": 0.52,
+     "desvio": 0.13
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "suba_pp": 0.46,
+     "desvio": 0.29
+    },
+    "rasgo de mercado": {
+     "suba_pp": 4.63,
+     "desvio": 0.37
+    },
+    "fotos": {
+     "suba_pp": 9.33,
+     "desvio": 0.64
+    }
+   }
+  },
+  {
+   "semilla": 45,
+   "n_test": 1634,
+   "medape_completo": 12.04,
+   "ablacion": {
+    "superficie": {
+     "delta_pp": 0.99,
+     "ic95": [
+      0.27,
+      1.64
+     ],
+     "wilcoxon_p": 2.973616049603442e-07,
+     "avisos_donde_el_otro_acierta_mejor": 719,
+     "avisos_donde_el_campeon_acierta_mejor": 915,
+     "columnas": [
+      "area_total",
+      "area_cubierta",
+      "descubierta",
+      "cubierta_faltante"
+     ]
+    },
+    "dormitorios y baños": {
+     "delta_pp": -0.2,
+     "ic95": [
+      -0.67,
+      0.22
+     ],
+     "wilcoxon_p": 0.2096471981816963,
+     "avisos_donde_el_otro_acierta_mejor": 808,
+     "avisos_donde_el_campeon_acierta_mejor": 826,
+     "columnas": [
+      "habitaciones",
+      "banos"
+     ]
+    },
+    "antigüedad": {
+     "delta_pp": -0.06,
+     "ic95": [
+      -0.44,
+      0.28
+     ],
+     "wilcoxon_p": 0.27179085166091854,
+     "avisos_donde_el_otro_acierta_mejor": 801,
+     "avisos_donde_el_campeon_acierta_mejor": 833,
+     "columnas": [
+      "antiguedad"
+     ]
+    },
+    "cochera y pileta": {
+     "delta_pp": 0.46,
+     "ic95": [
+      -0.04,
+      0.77
+     ],
+     "wilcoxon_p": 1.1343338442582352e-06,
+     "avisos_donde_el_otro_acierta_mejor": 733,
+     "avisos_donde_el_campeon_acierta_mejor": 901,
+     "columnas": [
+      "cochera",
+      "pileta"
+     ]
+    },
+    "atributos de la descripción": {
+     "delta_pp": -0.13,
+     "ic95": [
+      -0.49,
+      0.2
+     ],
+     "wilcoxon_p": 0.2215162143292415,
+     "avisos_donde_el_otro_acierta_mejor": 818,
+     "avisos_donde_el_campeon_acierta_mejor": 816,
+     "columnas": [
+      "attr_parrilla",
+      "attr_quincho",
+      "attr_lavadero",
+      "attr_patio",
+      "attr_jardin",
+      "attr_terraza",
+      "attr_balcon",
+      "attr_aire",
+      "attr_calefaccion",
+      "attr_placard",
+      "attr_vestidor",
+      "attr_suite",
+      "attr_toilette",
+      "attr_luminoso",
+      "attr_a_estrenar",
+      "attr_a_refaccionar",
+      "attr_apto_credito",
+      "attr_amoblado",
+      "attr_seguridad",
+      "attr_amenities",
+      "attr_parquet",
+      "attr_porcelanato"
+     ]
+    },
+    "tipo de propiedad": {
+     "delta_pp": 0.19,
+     "ic95": [
+      -0.24,
+      0.49
+     ],
+     "wilcoxon_p": 0.1440370136406409,
+     "avisos_donde_el_otro_acierta_mejor": 792,
+     "avisos_donde_el_campeon_acierta_mejor": 842,
+     "columnas": [
+      "tipo_Casa",
+      "tipo_Departamento",
+      "tipo_Duplex",
+      "tipo_PH"
+     ]
+    },
+    "coordenadas": {
+     "delta_pp": 0.08,
+     "ic95": [
+      -0.34,
+      0.45
+     ],
+     "wilcoxon_p": 0.028315361018709753,
+     "avisos_donde_el_otro_acierta_mejor": 778,
+     "avisos_donde_el_campeon_acierta_mejor": 856,
+     "columnas": [
+      "lat",
+      "lon"
+     ]
+    },
+    "distancia al centro": {
+     "delta_pp": -0.24,
+     "ic95": [
+      -0.68,
+      0.05
+     ],
+     "wilcoxon_p": 0.10418444590990233,
+     "avisos_donde_el_otro_acierta_mejor": 793,
+     "avisos_donde_el_campeon_acierta_mejor": 841,
+     "columnas": [
+      "dist_centro"
+     ]
+    },
+    "servicios cercanos": {
+     "delta_pp": 0.26,
+     "ic95": [
+      -0.21,
+      0.8
+     ],
+     "wilcoxon_p": 0.0005537258830394408,
+     "avisos_donde_el_otro_acierta_mejor": 771,
+     "avisos_donde_el_campeon_acierta_mejor": 863,
+     "columnas": [
+      "dist_escuela",
+      "dist_supermercado",
+      "dist_hospital",
+      "dist_plaza",
+      "dist_transporte",
+      "n_escuela_500m",
+      "n_supermercado_500m",
+      "n_hospital_500m",
+      "n_plaza_500m",
+      "n_transporte_500m"
+     ]
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "delta_pp": -0.0,
+     "ic95": [
+      -0.42,
+      0.33
+     ],
+     "wilcoxon_p": 0.031996740630729874,
+     "avisos_donde_el_otro_acierta_mejor": 793,
+     "avisos_donde_el_campeon_acierta_mejor": 841,
+     "columnas": [
+      "zona_usd_m2_k15",
+      "zona_usd_m2_k50"
+     ]
+    },
+    "rasgo de mercado": {
+     "delta_pp": 0.31,
+     "ic95": [
+      -0.25,
+      0.72
+     ],
+     "wilcoxon_p": 0.37516046547852744,
+     "avisos_donde_el_otro_acierta_mejor": 824,
+     "avisos_donde_el_campeon_acierta_mejor": 810,
+     "columnas": [
+      "log10_mercado"
+     ]
+    },
+    "fotos": {
+     "delta_pp": 1.22,
+     "ic95": [
+      0.4,
+      2.13
+     ],
+     "wilcoxon_p": 3.1120491739254154e-05,
+     "avisos_donde_el_otro_acierta_mejor": 745,
+     "avisos_donde_el_campeon_acierta_mejor": 889,
+     "columnas": [
+      "vis_0",
+      "vis_1",
+      "vis_2",
+      "vis_3",
+      "vis_4",
+      "vis_5",
+      "vis_6",
+      "vis_7",
+      "vis_8",
+      "vis_9",
+      "vis_10",
+      "vis_11",
+      "vis_12",
+      "vis_13",
+      "vis_14",
+      "vis_15"
+     ]
+    }
+   },
+   "permutacion": {
+    "superficie": {
+     "suba_pp": 19.73,
+     "desvio": 0.61
+    },
+    "dormitorios y baños": {
+     "suba_pp": 1.0,
+     "desvio": 0.13
+    },
+    "antigüedad": {
+     "suba_pp": 1.0,
+     "desvio": 0.14
+    },
+    "cochera y pileta": {
+     "suba_pp": 0.77,
+     "desvio": 0.17
+    },
+    "atributos de la descripción": {
+     "suba_pp": -0.03,
+     "desvio": 0.14
+    },
+    "tipo de propiedad": {
+     "suba_pp": 1.09,
+     "desvio": 0.12
+    },
+    "coordenadas": {
+     "suba_pp": 0.41,
+     "desvio": 0.23
+    },
+    "distancia al centro": {
+     "suba_pp": 0.62,
+     "desvio": 0.09
+    },
+    "servicios cercanos": {
+     "suba_pp": 0.51,
+     "desvio": 0.18
+    },
+    "nivel zonal (USD/m² de los vecinos)": {
+     "suba_pp": 0.22,
+     "desvio": 0.11
+    },
+    "rasgo de mercado": {
+     "suba_pp": 5.25,
+     "desvio": 0.43
+    },
+    "fotos": {
+     "suba_pp": 8.93,
+     "desvio": 0.5
+    }
+   }
+  }
+ ]
+}

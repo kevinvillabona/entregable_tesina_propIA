@@ -1,0 +1,22 @@
+﻿columna,descripcion
+"portal, id_portal, url",Identificación del aviso en su portal
+tipo,"Casa, Departamento, PH, Duplex, Terreno, etc."
+operacion,Venta o alquiler
+"precio, moneda, expensas",Precio publicado tal como figura en el aviso
+"area_total, area_cubierta",Superficie en m2; en casas la total es el lote
+"habitaciones, banos, antiguedad","Ambientes o dormitorios, baños y años"
+"cochera, pileta, apto_banco",Verdadero o falso según el aviso
+"direccion, barrio, ciudad_norm","Ubicación publicada y ciudad normalizada (La Plata, Berisso o Ensenada)"
+"lat, lon, coord_origen",Coordenada; coord_origen = publicada si la dio el portal
+geocode_metodo,"Cómo se obtuvo la coordenada: publicada, intersección de calles, dirección con altura o centroide del barrio o la ciudad"
+atributos,"Atributos extraídos de la descripción, separados por | (parrilla, quincho, a_refaccionar, etc.)"
+reservado,"Aviso con seña; solo BNA lo publica, vacío si el portal no lo informa"
+"activo, fecha_scraping, fecha_ultima_vista, fecha_baja",Ciclo de vida del aviso
+"flag_precio_outlier, flag_area_rural",Marcas de la limpieza (no excluyen)
+"dist_centro, dist_escuela, dist_supermercado, dist_hospital, dist_plaza, dist_transporte",Distancia en metros al centro y al servicio más cercano de cada tipo
+"n_escuela_500m, n_supermercado_500m, n_hospital_500m, n_plaza_500m, n_transporte_500m",Cantidad de servicios de cada tipo a menos de 500 m
+en_modelado,Solo corpus: 1 si el aviso está en modelado.csv
+grupo,Solo modelado: grupo de partición; el mismo inmueble publicado varias veces comparte grupo y nunca queda a ambos lados de la división
+en_la_plata,Solo modelado: 1 si es de La Plata (la muestra del informe)
+la_plata_prueba_s42 ... s45,"Solo modelado: 1 si el aviso está en la prueba de esa partición, versión La Plata (vacío fuera de La Plata)"
+tres_ciudades_prueba_s42 ... s45,Solo modelado: lo mismo para la versión de las tres ciudades

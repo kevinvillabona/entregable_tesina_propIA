@@ -1,0 +1,732 @@
+{
+ "fecha": "2026-10-27",
+ "corpus": {
+  "en_base": 16107,
+  "activos": 15211,
+  "bajas": 896,
+  "en_usd": 14716,
+  "sin_precio": 334,
+  "reservados": 206,
+  "por_ciudad": {
+   "La Plata": 13553,
+   "Berisso": 1125,
+   "Ensenada": 533
+  },
+  "por_portal": {
+   "century21": 4842,
+   "remax": 3398,
+   "argenprop": 2906,
+   "yacoub": 2094,
+   "bna": 729,
+   "sabella": 361,
+   "axion": 281,
+   "pagano": 266,
+   "cipollone": 207,
+   "kuligowski": 61,
+   "ericamijailovsky": 36,
+   "pennazza": 29,
+   "mchama": 1
+  },
+  "por_tipo": {
+   "Casa": 4780,
+   "Departamento": 4725,
+   "Terreno": 3700,
+   "PH": 1015,
+   "Local": 258,
+   "Campo": 149,
+   "Cochera": 142,
+   "Oficina": 129,
+   "Galpon": 83,
+   "Duplex": 79,
+   "None": 28,
+   "fondo de comercio": 14,
+   "Edificio": 13,
+   "departamento_piso": 12,
+   "deposito": 8,
+   "depósito": 7,
+   "fondo_de_comercio": 6,
+   "Departamento monoambiente": 5,
+   "edificio comercial": 4,
+   "hotel": 4,
+   "Fondo de Comercio": 3,
+   "terreo": 3,
+   "department": 3,
+   "consultorio": 2,
+   "terrenos": 2,
+   "departamento estandar": 2,
+   "otros": 2,
+   "negocio especial": 2,
+   "departamento_triplex": 2,
+   "Hotel": 2,
+   "Casa + local": 1,
+   "departamento monoambiente": 1,
+   "fondo_comercio": 1,
+   "PH en dúplex": 1,
+   "block": 1,
+   "venta": 1,
+   "lote/galpón": 1,
+   "galpón/depósito": 1,
+   "Triplex": 1,
+   "Edificio Comercial": 1,
+   "termination": 1,
+   "tero": 1,
+   "casa ph": 1,
+   "departamento duplex": 1,
+   "terreno o lote": 1,
+   "house": 1,
+   "casa en bloque": 1,
+   "Depósito": 1,
+   "casa duplex": 1,
+   "cabaña": 1,
+   "casadaestrenar": 1,
+   "terrene_y_lote": 1,
+   "chalet": 1,
+   "Chalet": 1,
+   "departamento Duplex": 1,
+   "depósito/galpon": 1,
+   "casa, departamento, galpón": 1
+  },
+  "con_atributos_pct": 59.8,
+  "ultima_actualizacion": "2026-10-08 16:34:54.629944+00:00",
+  "pct_la_plata": 89,
+  "pct_usd": 97
+ },
+ "limpieza": {
+  "entrada": 18694,
+  "salida": 15754,
+  "alquileres": 1643,
+  "fuera_de_zona": 1297,
+  "retencion_pct": 84.3,
+  "log": "scrape_2026-10-08.log"
+ },
+ "geocode": {
+  "metodos": {
+   "coord_publicada": 11422,
+   "overpass_interseccion": 1569,
+   "centroide_ciudad": 1480,
+   "nominatim_altura": 417,
+   "centroide_barrio": 323
+  },
+  "n": 15211,
+  "exacto_pct": 88
+ },
+ "fotos": {
+  "en_bd": 281564,
+  "clasificadas": 319836,
+  "utiles": 307307,
+  "vectores_clip": 312568,
+  "vectores_dino": 312568
+ },
+ "embudo": [
+  {
+   "corte": "en la base",
+   "n": 16107
+  },
+  {
+   "corte": "activos",
+   "n": 15211,
+   "pierde": 896
+  },
+  {
+   "corte": "venta",
+   "n": 15211,
+   "pierde": 0
+  },
+  {
+   "corte": "USD con precio",
+   "n": 14716,
+   "pierde": 495
+  },
+  {
+   "corte": "tipo residencial",
+   "n": 10278,
+   "pierde": 4438
+  },
+  {
+   "corte": "area 15-5000 m2",
+   "n": 9554,
+   "pierde": 724
+  },
+  {
+   "corte": "USD/m2 100-10000",
+   "n": 9344,
+   "pierde": 210
+  },
+  {
+   "corte": "geocode no centroide de ciudad",
+   "n": 8721,
+   "pierde": 623
+  }
+ ],
+ "brecha": {
+  "con_badge": 8721,
+  "reparto": {
+   "sobre": 2273,
+   "en": 4406,
+   "bajo": 2042
+  },
+  "reparto_pct": {
+   "sobre": 26,
+   "en": 51,
+   "bajo": 23
+  }
+ },
+ "historial": {
+  "registros": 16625,
+  "con_cambio_real": 835
+ },
+ "duplicados": {
+  "grupos": 774,
+  "avisos": 1621
+ },
+ "campeon": {
+  "generado": "2026-10-27 09:19:23",
+  "n_modelado": 8721,
+  "ultimo_retrain_n": 8571,
+  "ultimo_retrain_fecha": "2026-10-27",
+  "seed": 42,
+  "hiperparametros": {
+   "n_estimators": 3000,
+   "learning_rate": 0.03,
+   "max_depth": 8,
+   "min_child_weight": 8,
+   "reg_lambda": 0.5,
+   "subsample": 0.9,
+   "colsample_bytree": 0.9,
+   "early_stopping_rounds": 150,
+   "eval_metric": "mae",
+   "random_state": 42
+  },
+  "n_bag": 5,
+  "campeon": {
+   "medape_full": 12.31,
+   "medape_train": 1.47,
+   "por_ciudad": {
+    "Berisso": {
+     "medape": 14.2,
+     "n": 81
+    },
+    "Ensenada": {
+     "medape": 13.91,
+     "n": 35
+    },
+    "La Plata": {
+     "medape": 12.26,
+     "n": 1635
+    }
+   },
+   "n_test": 1751,
+   "n_train": 6970,
+   "best_iteration": 1467
+  },
+  "ablacion": {
+   "tabular": {
+    "medape_full": 16.61,
+    "medape_train": 11.21,
+    "por_ciudad": {
+     "Berisso": {
+      "medape": 18.89,
+      "n": 81
+     },
+     "Ensenada": {
+      "medape": 22.92,
+      "n": 35
+     },
+     "La Plata": {
+      "medape": 16.4,
+      "n": 1635
+     }
+    },
+    "n_test": 1751,
+    "n_train": 6970,
+    "best_iteration": 349
+   },
+   "geo": {
+    "medape_full": 32.41,
+    "medape_train": 20.8,
+    "por_ciudad": {
+     "Berisso": {
+      "medape": 23.36,
+      "n": 81
+     },
+     "Ensenada": {
+      "medape": 23.63,
+      "n": 35
+     },
+     "La Plata": {
+      "medape": 32.98,
+      "n": 1635
+     }
+    },
+    "n_test": 1751,
+    "n_train": 6970,
+    "best_iteration": 326
+   },
+   "full": {
+    "medape_full": 13.07,
+    "medape_train": 3.53,
+    "por_ciudad": {
+     "Berisso": {
+      "medape": 17.94,
+      "n": 81
+     },
+     "Ensenada": {
+      "medape": 15.28,
+      "n": 35
+     },
+     "La Plata": {
+      "medape": 12.93,
+      "n": 1635
+     }
+    },
+    "n_test": 1751,
+    "n_train": 6970,
+    "best_iteration": 837
+   }
+  }
+ },
+ "servible": {
+  "medape": 11.87,
+  "n_modelado": 8721,
+  "fecha": "",
+  "medape_sin_fusion": 12.31,
+  "medape_con_fusion": 11.87,
+  "cobertura": 58.5,
+  "cobertura_objetivo": 60.0,
+  "ancho_mediano_pct": 32.4
+ },
+ "escalera": {
+  "fecha": "2026-10-27",
+  "n": 8721,
+  "semillas": [
+   42,
+   43,
+   44,
+   45
+  ],
+  "hiperparametros": {
+   "n_estimators": 3000,
+   "learning_rate": 0.03,
+   "max_depth": 8,
+   "min_child_weight": 8,
+   "reg_lambda": 0.5,
+   "subsample": 0.9,
+   "colsample_bytree": 0.9,
+   "early_stopping_rounds": 150,
+   "eval_metric": "mae",
+   "random_state": 42
+  },
+  "n_bag": 5,
+  "resumen": {
+   "mercado": {
+    "media": 25.12,
+    "desvio": 1.16,
+    "min": 23.45,
+    "max": 26.09
+   },
+   "lineal": {
+    "media": 21.0,
+    "desvio": 0.21,
+    "min": 20.71,
+    "max": 21.19
+   },
+   "tabular": {
+    "media": 17.05,
+    "desvio": 0.68,
+    "min": 16.47,
+    "max": 17.97
+   },
+   "full": {
+    "media": 13.33,
+    "desvio": 0.45,
+    "min": 12.9,
+    "max": 13.9
+   },
+   "full+zonal": {
+    "media": 13.04,
+    "desvio": 0.48,
+    "min": 12.42,
+    "max": 13.42
+   },
+   "full+zonal+visual": {
+    "media": 11.86,
+    "desvio": 0.29,
+    "min": 11.48,
+    "max": 12.19
+   }
+  },
+  "aporte_zonal": [
+   0.6500000000000004,
+   0.040000000000000924,
+   0.4800000000000004,
+   0.019999999999999574
+  ],
+  "aporte_visual": [
+   0.5299999999999994,
+   1.5600000000000005,
+   1.2300000000000004,
+   1.4000000000000004
+  ],
+  "segmentos_modelo_completo": {
+   "Casa": 15.36,
+   "Departamento": 9.52,
+   "PH": 11.07,
+   ">120 m2": 15.16,
+   "quintil caro": 14.88,
+   "La Plata": 11.56,
+   "Berisso": 16.09,
+   "Ensenada": 14.66
+  },
+  "filas": [
+   {
+    "semilla": 42,
+    "n_test": 1751,
+    "mercado": {
+     "medape": 26.09
+    },
+    "lineal": {
+     "medape": 21.09
+    },
+    "tabular": {
+     "medape": 16.61,
+     "best_iter": 349
+    },
+    "full": {
+     "medape": 13.07,
+     "best_iter": 837
+    },
+    "full+zonal": {
+     "medape": 12.42,
+     "best_iter": 1424,
+     "segmentos": {
+      "Casa": 16.13,
+      "Departamento": 10.5,
+      "PH": 12.86,
+      ">120 m2": 16.98,
+      "quintil caro": 17.19,
+      "La Plata": 12.27,
+      "Berisso": 15.85,
+      "Ensenada": 14.36
+     }
+    },
+    "full+zonal+visual": {
+     "medape": 11.89,
+     "best_iter": 1351,
+     "segmentos": {
+      "Casa": 15.16,
+      "Departamento": 9.64,
+      "PH": 11.72,
+      ">120 m2": 15.17,
+      "quintil caro": 14.51,
+      "La Plata": 11.43,
+      "Berisso": 17.7,
+      "Ensenada": 16.45
+     }
+    }
+   },
+   {
+    "semilla": 43,
+    "n_test": 1749,
+    "mercado": {
+     "medape": 25.69
+    },
+    "lineal": {
+     "medape": 21.02
+    },
+    "tabular": {
+     "medape": 16.47,
+     "best_iter": 620
+    },
+    "full": {
+     "medape": 13.46,
+     "best_iter": 1451
+    },
+    "full+zonal": {
+     "medape": 13.42,
+     "best_iter": 1507,
+     "segmentos": {
+      "Casa": 16.22,
+      "Departamento": 11.37,
+      "PH": 11.22,
+      ">120 m2": 16.09,
+      "quintil caro": 17.29,
+      "La Plata": 13.4,
+      "Berisso": 14.65,
+      "Ensenada": 13.73
+     }
+    },
+    "full+zonal+visual": {
+     "medape": 11.86,
+     "best_iter": 1027,
+     "segmentos": {
+      "Casa": 15.08,
+      "Departamento": 9.76,
+      "PH": 11.26,
+      ">120 m2": 14.71,
+      "quintil caro": 14.33,
+      "La Plata": 11.61,
+      "Berisso": 16.63,
+      "Ensenada": 9.44
+     }
+    }
+   },
+   {
+    "semilla": 44,
+    "n_test": 1752,
+    "mercado": {
+     "medape": 25.23
+    },
+    "lineal": {
+     "medape": 20.71
+    },
+    "tabular": {
+     "medape": 17.14,
+     "best_iter": 319
+    },
+    "full": {
+     "medape": 13.9,
+     "best_iter": 1239
+    },
+    "full+zonal": {
+     "medape": 13.42,
+     "best_iter": 1440,
+     "segmentos": {
+      "Casa": 17.4,
+      "Departamento": 11.38,
+      "PH": 12.37,
+      ">120 m2": 16.82,
+      "quintil caro": 19.3,
+      "La Plata": 13.35,
+      "Berisso": 15.07,
+      "Ensenada": 12.81
+     }
+    },
+    "full+zonal+visual": {
+     "medape": 12.19,
+     "best_iter": 1051,
+     "segmentos": {
+      "Casa": 15.87,
+      "Departamento": 9.77,
+      "PH": 11.14,
+      ">120 m2": 15.54,
+      "quintil caro": 15.88,
+      "La Plata": 12.16,
+      "Berisso": 13.34,
+      "Ensenada": 14.71
+     }
+    }
+   },
+   {
+    "semilla": 45,
+    "n_test": 1748,
+    "mercado": {
+     "medape": 23.45
+    },
+    "lineal": {
+     "medape": 21.19
+    },
+    "tabular": {
+     "medape": 17.97,
+     "best_iter": 221
+    },
+    "full": {
+     "medape": 12.9,
+     "best_iter": 1158
+    },
+    "full+zonal": {
+     "medape": 12.88,
+     "best_iter": 925,
+     "segmentos": {
+      "Casa": 16.67,
+      "Departamento": 10.46,
+      "PH": 12.88,
+      ">120 m2": 16.76,
+      "quintil caro": 18.34,
+      "La Plata": 12.76,
+      "Berisso": 14.67,
+      "Ensenada": 17.46
+     }
+    },
+    "full+zonal+visual": {
+     "medape": 11.48,
+     "best_iter": 1629,
+     "segmentos": {
+      "Casa": 15.34,
+      "Departamento": 8.93,
+      "PH": 10.15,
+      ">120 m2": 15.22,
+      "quintil caro": 14.79,
+      "La Plata": 11.03,
+      "Berisso": 16.67,
+      "Ensenada": 18.02
+     }
+    }
+   }
+  ]
+ },
+ "radiografia": {
+  "fecha": "2026-10-08",
+  "embudo": [
+   {
+    "corte": "en la base",
+    "n": 16107
+   },
+   {
+    "corte": "activos",
+    "n": 15211,
+    "pierde": 896
+   },
+   {
+    "corte": "venta",
+    "n": 15211,
+    "pierde": 0
+   },
+   {
+    "corte": "USD con precio",
+    "n": 14716,
+    "pierde": 495
+   },
+   {
+    "corte": "tipo residencial",
+    "n": 10278,
+    "pierde": 4438
+   },
+   {
+    "corte": "area 15-5000 m2",
+    "n": 9554,
+    "pierde": 724
+   },
+   {
+    "corte": "USD/m2 100-10000",
+    "n": 9344,
+    "pierde": 210
+   },
+   {
+    "corte": "geocode no centroide de ciudad",
+    "n": 8721,
+    "pierde": 623
+   }
+  ],
+  "correlaciones": {
+   "dist_centro": {
+    "pearson": -0.483,
+    "spearman": -0.604,
+    "n": 8545
+   },
+   "dist_escuela": {
+    "pearson": -0.336,
+    "spearman": -0.44,
+    "n": 8545
+   },
+   "dist_supermercado": {
+    "pearson": -0.32,
+    "spearman": -0.473,
+    "n": 8545
+   },
+   "dist_hospital": {
+    "pearson": -0.343,
+    "spearman": -0.415,
+    "n": 8545
+   },
+   "dist_plaza": {
+    "pearson": -0.275,
+    "spearman": -0.378,
+    "n": 8545
+   },
+   "dist_transporte": {
+    "pearson": -0.284,
+    "spearman": -0.369,
+    "n": 8545
+   }
+  },
+  "correlacion_dist_centro_por_tipo": {
+   "Casa": -0.314,
+   "Departamento": -0.286,
+   "PH": -0.403
+  },
+  "usd_m2_mediano_tipo": {
+   "Casa": 417.0,
+   "Departamento": 1360.0,
+   "Duplex": 777.0,
+   "PH": 746.0
+  },
+  "usd_m2_mediano_ciudad": {
+   "Berisso": 381.0,
+   "Ensenada": 407.0,
+   "La Plata": 915.0
+  },
+  "geocode": {
+   "coord_publicada": 11422,
+   "overpass_interseccion": 1569,
+   "centroide_ciudad": 1480,
+   "nominatim_altura": 417,
+   "centroide_barrio": 323
+  }
+ },
+ "reservados": {
+  "fecha": "2026-10-27",
+  "banda_neutra": 13.3,
+  "n_reservados_activos": 206,
+  "reservados": {
+   "n": 190,
+   "mediana": 0.0,
+   "media": 1.1,
+   "p25": -14.3,
+   "p75": 13.6,
+   "reparto": {
+    "sobre": 25,
+    "en": 47,
+    "bajo": 27
+   }
+  },
+  "en_venta": {
+   "n": 670,
+   "mediana": 1.9,
+   "media": 4.8,
+   "p25": -7.9,
+   "p75": 14.8,
+   "reparto": {
+    "sobre": 27,
+    "en": 58,
+    "bajo": 15
+   }
+  },
+  "mannwhitney_p": 0.0359,
+  "mannwhitney_p_una_cola": 0.018,
+  "diferencia_mediana_pp": -1.9
+ },
+ "gate_referencia": {
+  "cobertura": 57.8,
+  "cobertura_objetivo": 60.0,
+  "fecha": "2026-09-04",
+  "medape_con_fusion": 11.4,
+  "medape_sin_fusion": 13.33,
+  "n_modelado": 7471
+ },
+ "mlp": {
+  "xgboost": {
+   "media": 11.7,
+   "desvio": 0.34,
+   "min": 11.22,
+   "max": 11.96,
+   "segundos_medios": 9.0
+  },
+  "mlp": {
+   "media": 15.65,
+   "desvio": 0.42,
+   "min": 15.2,
+   "max": 16.21,
+   "segundos_medios": 14.1
+  },
+  "diferencia": {
+   "media": 3.95,
+   "por_semilla": [
+    4.33,
+    4.25,
+    3.29,
+    3.94
+   ],
+   "gana_el_arbol_en_las_4": true
+  }
+ }
+}

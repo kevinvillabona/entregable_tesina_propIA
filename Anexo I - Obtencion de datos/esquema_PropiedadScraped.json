@@ -1,0 +1,399 @@
+{
+  "$defs": {
+    "VendedorScraped": {
+      "description": "Inmobiliaria o particular que publica el aviso (futura tabla `vendedores`).",
+      "properties": {
+        "nombre": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Nombre de la inmobiliaria o del particular",
+          "title": "Nombre"
+        },
+        "tipo": {
+          "anyOf": [
+            {
+              "enum": [
+                "particular",
+                "inmobiliaria"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Si publica un particular o una inmobiliaria",
+          "title": "Tipo"
+        },
+        "telefono": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Teléfono de contacto si aparece",
+          "title": "Telefono"
+        }
+      },
+      "title": "VendedorScraped",
+      "type": "object"
+    }
+  },
+  "description": "Una propiedad extraída de un aviso (futura tabla `propiedades`).",
+  "properties": {
+    "portal": {
+      "default": "argenprop",
+      "title": "Portal",
+      "type": "string"
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "URL del aviso (se completa fuera del LLM)",
+      "title": "Url"
+    },
+    "id_portal": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "ID del aviso en el portal (se completa fuera del LLM)",
+      "title": "Id Portal"
+    },
+    "titulo": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Título del aviso",
+      "title": "Titulo"
+    },
+    "descripcion": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Descripción textual completa del aviso",
+      "title": "Descripcion"
+    },
+    "tipo": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Tipo: casa, departamento, ph, terreno, local, etc.",
+      "title": "Tipo"
+    },
+    "operacion": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Operación: venta o alquiler",
+      "title": "Operacion"
+    },
+    "precio": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Precio publicado (solo el número, sin símbolos)",
+      "title": "Precio"
+    },
+    "moneda": {
+      "anyOf": [
+        {
+          "enum": [
+            "USD",
+            "ARS"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Moneda del precio",
+      "title": "Moneda"
+    },
+    "expensas": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Monto de expensas si aplica",
+      "title": "Expensas"
+    },
+    "area_total": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Superficie total en m²",
+      "title": "Area Total"
+    },
+    "area_cubierta": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Superficie cubierta en m²",
+      "title": "Area Cubierta"
+    },
+    "habitaciones": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Cantidad de ambientes/dormitorios",
+      "title": "Habitaciones"
+    },
+    "banos": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Cantidad de baños",
+      "title": "Banos"
+    },
+    "cochera": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "True si tiene cochera/garage",
+      "title": "Cochera"
+    },
+    "pileta": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "True si tiene pileta/piscina",
+      "title": "Pileta"
+    },
+    "apto_banco": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "True si el aviso indica que es apto crédito bancario",
+      "title": "Apto Banco"
+    },
+    "antiguedad": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Antigüedad en años (0 si es a estrenar)",
+      "title": "Antiguedad"
+    },
+    "direccion": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Dirección aproximada o calle",
+      "title": "Direccion"
+    },
+    "barrio": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Barrio",
+      "title": "Barrio"
+    },
+    "ciudad": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Ciudad/localidad",
+      "title": "Ciudad"
+    },
+    "lat": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Latitud publicada por el portal, si la trae",
+      "title": "Lat"
+    },
+    "lon": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Longitud publicada por el portal, si la trae",
+      "title": "Lon"
+    },
+    "coord_origen": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Origen de lat/lon: 'publicada' o None",
+      "title": "Coord Origen"
+    },
+    "reservado": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "El portal marca el aviso como reservado",
+      "title": "Reservado"
+    },
+    "fotos_urls": {
+      "description": "URLs de las fotos de la propiedad",
+      "items": {
+        "type": "string"
+      },
+      "title": "Fotos Urls",
+      "type": "array"
+    },
+    "vendedor": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/VendedorScraped"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "title": "PropiedadScraped",
+  "type": "object"
+}

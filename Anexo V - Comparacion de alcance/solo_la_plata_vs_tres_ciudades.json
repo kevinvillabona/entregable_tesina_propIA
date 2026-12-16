@@ -1,0 +1,186 @@
+{
+ "fecha": "2026-10-28",
+ "n": 8721,
+ "filas": [
+  {
+   "semilla": 42,
+   "n_test": 1751,
+   "global_tres_ciudades": 11.88,
+   "por_ciudad": {
+    "La Plata": {
+     "n": 1635,
+     "medape": 11.45,
+     "ic95": [
+      10.87,
+      12.28
+     ]
+    },
+    "Berisso": {
+     "n": 81,
+     "medape": 18.89,
+     "ic95": [
+      14.57,
+      24.76
+     ]
+    },
+    "Ensenada": {
+     "n": 35,
+     "medape": 19.38,
+     "ic95": [
+      9.64,
+      24.85
+     ]
+    }
+   },
+   "la_plata_entrenando_con_las_tres": 11.45,
+   "la_plata_entrenando_solo_la_plata": 12.0,
+   "delta_pp": 0.55,
+   "delta_ic95": [
+    -0.16,
+    0.96
+   ],
+   "wilcoxon_p": 0.01055321471218524,
+   "tipos_test_lp": {
+    "Departamento": 803,
+    "Casa": 642,
+    "PH": 177,
+    "Duplex": 13
+   }
+  },
+  {
+   "semilla": 43,
+   "n_test": 1749,
+   "global_tres_ciudades": 11.67,
+   "por_ciudad": {
+    "La Plata": {
+     "n": 1633,
+     "medape": 11.42,
+     "ic95": [
+      10.95,
+      12.24
+     ]
+    },
+    "Berisso": {
+     "n": 80,
+     "medape": 17.88,
+     "ic95": [
+      13.37,
+      21.11
+     ]
+    },
+    "Ensenada": {
+     "n": 36,
+     "medape": 10.12,
+     "ic95": [
+      5.95,
+      23.56
+     ]
+    }
+   },
+   "la_plata_entrenando_con_las_tres": 11.42,
+   "la_plata_entrenando_solo_la_plata": 11.43,
+   "delta_pp": 0.01,
+   "delta_ic95": [
+    -0.65,
+    0.52
+   ],
+   "wilcoxon_p": 0.07820704028857138,
+   "tipos_test_lp": {
+    "Departamento": 802,
+    "Casa": 641,
+    "PH": 178,
+    "Duplex": 12
+   }
+  },
+  {
+   "semilla": 44,
+   "n_test": 1752,
+   "global_tres_ciudades": 11.88,
+   "por_ciudad": {
+    "La Plata": {
+     "n": 1636,
+     "medape": 11.83,
+     "ic95": [
+      11.15,
+      12.8
+     ]
+    },
+    "Berisso": {
+     "n": 81,
+     "medape": 13.97,
+     "ic95": [
+      9.89,
+      17.73
+     ]
+    },
+    "Ensenada": {
+     "n": 35,
+     "medape": 11.44,
+     "ic95": [
+      8.08,
+      19.47
+     ]
+    }
+   },
+   "la_plata_entrenando_con_las_tres": 11.83,
+   "la_plata_entrenando_solo_la_plata": 11.8,
+   "delta_pp": -0.03,
+   "delta_ic95": [
+    -0.65,
+    0.38
+   ],
+   "wilcoxon_p": 0.6305310070255281,
+   "tipos_test_lp": {
+    "Departamento": 803,
+    "Casa": 642,
+    "PH": 176,
+    "Duplex": 15
+   }
+  },
+  {
+   "semilla": 45,
+   "n_test": 1748,
+   "global_tres_ciudades": 11.49,
+   "por_ciudad": {
+    "La Plata": {
+     "n": 1633,
+     "medape": 11.03,
+     "ic95": [
+      10.36,
+      11.68
+     ]
+    },
+    "Berisso": {
+     "n": 80,
+     "medape": 16.57,
+     "ic95": [
+      15.23,
+      21.3
+     ]
+    },
+    "Ensenada": {
+     "n": 35,
+     "medape": 17.11,
+     "ic95": [
+      9.66,
+      26.4
+     ]
+    }
+   },
+   "la_plata_entrenando_con_las_tres": 11.03,
+   "la_plata_entrenando_solo_la_plata": 10.91,
+   "delta_pp": -0.12,
+   "delta_ic95": [
+    -0.65,
+    0.5
+   ],
+   "wilcoxon_p": 0.6674110265286086,
+   "tipos_test_lp": {
+    "Departamento": 804,
+    "Casa": 643,
+    "PH": 174,
+    "Duplex": 12
+   }
+  }
+ ]
+}

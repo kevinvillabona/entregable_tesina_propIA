@@ -1,0 +1,416 @@
+{
+ "fecha": "2026-10-28",
+ "alcance": "la_plata",
+ "n": 8157,
+ "elegidos": {
+  "pca_k": 16,
+  "profundidad": 8,
+  "arboles": 5,
+  "vecinos": "15+50",
+  "tasa": 0.03,
+  "particion": 0.2,
+  "cuantiles": "p20-p80"
+ },
+ "curvas": {
+  "pca_k": {
+   "elegido": 16,
+   "metodo": "validación cruzada agrupada de 5 bloques en entrenamiento",
+   "puntos": [
+    {
+     "valor": 0,
+     "medape_cv": 13.67,
+     "desvio_entre_bloques": 0.65,
+     "segundos": 8.8
+    },
+    {
+     "valor": 2,
+     "medape_cv": 12.72,
+     "desvio_entre_bloques": 0.4,
+     "segundos": 11.0
+    },
+    {
+     "valor": 4,
+     "medape_cv": 12.83,
+     "desvio_entre_bloques": 0.56,
+     "segundos": 10.7
+    },
+    {
+     "valor": 8,
+     "medape_cv": 12.67,
+     "desvio_entre_bloques": 0.94,
+     "segundos": 14.8
+    },
+    {
+     "valor": 16,
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.68,
+     "segundos": 18.6
+    },
+    {
+     "valor": 32,
+     "medape_cv": 12.38,
+     "desvio_entre_bloques": 0.35,
+     "segundos": 32.8
+    },
+    {
+     "valor": 64,
+     "medape_cv": 12.51,
+     "desvio_entre_bloques": 0.48,
+     "segundos": 52.9
+    }
+   ]
+  },
+  "profundidad": {
+   "elegido": 8,
+   "metodo": "validación cruzada agrupada de 5 bloques en entrenamiento",
+   "puntos": [
+    {
+     "valor": 3,
+     "medape_cv": 12.62,
+     "desvio_entre_bloques": 0.57,
+     "segundos": 11.2
+    },
+    {
+     "valor": 4,
+     "medape_cv": 12.43,
+     "desvio_entre_bloques": 0.52,
+     "segundos": 11.9
+    },
+    {
+     "valor": 5,
+     "medape_cv": 12.33,
+     "desvio_entre_bloques": 0.6,
+     "segundos": 11.0
+    },
+    {
+     "valor": 6,
+     "medape_cv": 12.29,
+     "desvio_entre_bloques": 0.52,
+     "segundos": 14.3
+    },
+    {
+     "valor": 7,
+     "medape_cv": 12.31,
+     "desvio_entre_bloques": 0.53,
+     "segundos": 22.2
+    },
+    {
+     "valor": 8,
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.68,
+     "segundos": 19.0
+    },
+    {
+     "valor": 10,
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.5,
+     "segundos": 27.6
+    },
+    {
+     "valor": 12,
+     "medape_cv": 12.34,
+     "desvio_entre_bloques": 0.41,
+     "segundos": 35.9
+    }
+   ]
+  },
+  "arboles": {
+   "elegido": 5,
+   "metodo": "validación cruzada agrupada de 5 bloques en entrenamiento",
+   "puntos": [
+    {
+     "valor": 1,
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.68,
+     "segundos": 19.2
+    },
+    {
+     "valor": 2,
+     "medape_cv": 12.25,
+     "desvio_entre_bloques": 0.61,
+     "segundos": 44.0
+    },
+    {
+     "valor": 3,
+     "medape_cv": 12.07,
+     "desvio_entre_bloques": 0.58,
+     "segundos": 64.5
+    },
+    {
+     "valor": 5,
+     "medape_cv": 12.16,
+     "desvio_entre_bloques": 0.48,
+     "segundos": 109.1
+    },
+    {
+     "valor": 8,
+     "medape_cv": 12.11,
+     "desvio_entre_bloques": 0.67,
+     "segundos": 178.1
+    },
+    {
+     "valor": 10,
+     "medape_cv": 12.07,
+     "desvio_entre_bloques": 0.62,
+     "segundos": 225.9
+    }
+   ]
+  },
+  "vecinos": {
+   "elegido": "15+50",
+   "metodo": "validación cruzada agrupada de 5 bloques en entrenamiento",
+   "puntos": [
+    {
+     "valor": "5",
+     "medape_cv": 12.15,
+     "desvio_entre_bloques": 0.6,
+     "segundos": 24.2
+    },
+    {
+     "valor": "15",
+     "medape_cv": 12.09,
+     "desvio_entre_bloques": 0.63,
+     "segundos": 27.0
+    },
+    {
+     "valor": "50",
+     "medape_cv": 12.32,
+     "desvio_entre_bloques": 0.63,
+     "segundos": 20.9
+    },
+    {
+     "valor": "5+15",
+     "medape_cv": 12.09,
+     "desvio_entre_bloques": 0.89,
+     "segundos": 22.7
+    },
+    {
+     "valor": "15+50",
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.68,
+     "segundos": 18.9
+    },
+    {
+     "valor": "5+15+50",
+     "medape_cv": 12.1,
+     "desvio_entre_bloques": 0.56,
+     "segundos": 20.2
+    },
+    {
+     "valor": "25+100",
+     "medape_cv": 12.41,
+     "desvio_entre_bloques": 0.5,
+     "segundos": 19.4
+    },
+    {
+     "valor": "50+150",
+     "medape_cv": 12.34,
+     "desvio_entre_bloques": 0.67,
+     "segundos": 21.4
+    }
+   ]
+  },
+  "tasa": {
+   "elegido": 0.03,
+   "metodo": "validación cruzada agrupada de 5 bloques en entrenamiento",
+   "puntos": [
+    {
+     "valor": 0.01,
+     "medape_cv": 12.18,
+     "desvio_entre_bloques": 0.49,
+     "segundos": 55.3
+    },
+    {
+     "valor": 0.03,
+     "medape_cv": 12.24,
+     "desvio_entre_bloques": 0.68,
+     "segundos": 18.9
+    },
+    {
+     "valor": 0.1,
+     "medape_cv": 12.47,
+     "desvio_entre_bloques": 0.52,
+     "segundos": 8.9
+    },
+    {
+     "valor": 0.3,
+     "medape_cv": 13.54,
+     "desvio_entre_bloques": 0.3,
+     "segundos": 4.2
+    }
+   ]
+  },
+  "particion": {
+   "elegido": 0.2,
+   "metodo": "4 semillas por fracción; bootstrap B=2000 del MedAPE de prueba",
+   "puntos": [
+    {
+     "fraccion_prueba": 0.1,
+     "n_prueba_medio": 818,
+     "n_entrenamiento_medio": 7338,
+     "medape_media": 11.46,
+     "medape_desvio_entre_semillas": 0.67,
+     "ancho_ic95_medio_pp": 2.18
+    },
+    {
+     "fraccion_prueba": 0.15,
+     "n_prueba_medio": 1225,
+     "n_entrenamiento_medio": 6932,
+     "medape_media": 11.98,
+     "medape_desvio_entre_semillas": 0.38,
+     "ancho_ic95_medio_pp": 1.64
+    },
+    {
+     "fraccion_prueba": 0.2,
+     "n_prueba_medio": 1633,
+     "n_entrenamiento_medio": 6523,
+     "medape_media": 12.17,
+     "medape_desvio_entre_semillas": 0.31,
+     "ancho_ic95_medio_pp": 1.48
+    },
+    {
+     "fraccion_prueba": 0.25,
+     "n_prueba_medio": 2041,
+     "n_entrenamiento_medio": 6116,
+     "medape_media": 12.22,
+     "medape_desvio_entre_semillas": 0.05,
+     "ancho_ic95_medio_pp": 1.35
+    },
+    {
+     "fraccion_prueba": 0.3,
+     "n_prueba_medio": 2449,
+     "n_entrenamiento_medio": 5707,
+     "medape_media": 12.33,
+     "medape_desvio_entre_semillas": 0.2,
+     "ancho_ic95_medio_pp": 1.23
+    }
+   ]
+  },
+  "cuantiles": {
+   "elegido": "p20-p80",
+   "metodo": "partición oficial; calibración conformal en 15% de entrenamiento",
+   "puntos": [
+    {
+     "nivel": "p25-p75",
+     "cobertura_objetivo": 50,
+     "cobertura_sin_calibrar": 33.4,
+     "cobertura": 50.7,
+     "ancho_mediano_pct": 27.0,
+     "por_tipo": {
+      "Casa": {
+       "n": 642,
+       "cobertura": 46.6,
+       "ancho_mediano_pct": 32.6
+      },
+      "Departamento": {
+       "n": 804,
+       "cobertura": 53.6,
+       "ancho_mediano_pct": 23.6
+      },
+      "PH": {
+       "n": 175,
+       "cobertura": 54.3,
+       "ancho_mediano_pct": 26.9
+      }
+     }
+    },
+    {
+     "nivel": "p20-p80",
+     "cobertura_objetivo": 60,
+     "cobertura_sin_calibrar": 42.1,
+     "cobertura": 61.3,
+     "ancho_mediano_pct": 35.3,
+     "por_tipo": {
+      "Casa": {
+       "n": 642,
+       "cobertura": 56.5,
+       "ancho_mediano_pct": 41.4
+      },
+      "Departamento": {
+       "n": 804,
+       "cobertura": 64.8,
+       "ancho_mediano_pct": 31.0
+      },
+      "PH": {
+       "n": 175,
+       "cobertura": 62.9,
+       "ancho_mediano_pct": 35.5
+      }
+     }
+    },
+    {
+     "nivel": "p15-p85",
+     "cobertura_objetivo": 70,
+     "cobertura_sin_calibrar": 50.6,
+     "cobertura": 69.7,
+     "ancho_mediano_pct": 44.0,
+     "por_tipo": {
+      "Casa": {
+       "n": 642,
+       "cobertura": 64.5,
+       "ancho_mediano_pct": 51.0
+      },
+      "Departamento": {
+       "n": 804,
+       "cobertura": 73.0,
+       "ancho_mediano_pct": 37.7
+      },
+      "PH": {
+       "n": 175,
+       "cobertura": 74.3,
+       "ancho_mediano_pct": 44.6
+      }
+     }
+    },
+    {
+     "nivel": "p10-p90",
+     "cobertura_objetivo": 80,
+     "cobertura_sin_calibrar": 63.4,
+     "cobertura": 82.6,
+     "ancho_mediano_pct": 60.4,
+     "por_tipo": {
+      "Casa": {
+       "n": 642,
+       "cobertura": 79.9,
+       "ancho_mediano_pct": 69.0
+      },
+      "Departamento": {
+       "n": 804,
+       "cobertura": 84.6,
+       "ancho_mediano_pct": 52.2
+      },
+      "PH": {
+       "n": 175,
+       "cobertura": 84.6,
+       "ancho_mediano_pct": 64.6
+      }
+     }
+    },
+    {
+     "nivel": "p5-p95",
+     "cobertura_objetivo": 90,
+     "cobertura_sin_calibrar": 77.8,
+     "cobertura": 92.1,
+     "ancho_mediano_pct": 86.8,
+     "por_tipo": {
+      "Casa": {
+       "n": 642,
+       "cobertura": 90.7,
+       "ancho_mediano_pct": 101.6
+      },
+      "Departamento": {
+       "n": 804,
+       "cobertura": 93.3,
+       "ancho_mediano_pct": 75.9
+      },
+      "PH": {
+       "n": 175,
+       "cobertura": 91.4,
+       "ancho_mediano_pct": 95.1
+      }
+     }
+    }
+   ]
+  }
+ }
+}
